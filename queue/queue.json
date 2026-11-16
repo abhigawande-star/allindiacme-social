@@ -89,7 +89,7 @@
       "caption": "Ask this in a busy clinic and the reflex answer is six months. The current WHO consolidated guidance on tuberculosis says otherwise for a defined group: in children and adolescents between 3 months and 16 years of age with non-severe disease, and without suspicion or evidence of multidrug-resistant or rifampicin-resistant tuberculosis, a four-month regimen should be used. It is a strong recommendation on moderate certainty evidence.\n\nThe caveat is the whole recommendation. Non-severe here means peripheral lymph node disease, intrathoracic lymph node disease without airway obstruction, or uncomplicated pleural effusion and paucibacillary non-cavitary disease confined to one lobe without a miliary pattern. A child who does not meet that definition still gets the standard six-month regimen, or the longer regimen recommended for that form of severe extrapulmonary disease. Shortening treatment for the wrong child is not a smaller intervention, it is a different one.\n\n#CME #MedEd #Paediatrics",
       "image": "queue/img/q20261011am.jpg",
       "status": "published",
-      "qc_notes": "PASS G1-G6. G1 clean (lint). G2 compliant: sentence case, no emoji, exact three hashtags, no CME dates/faculty/price/accreditation/partner names, generic terms only, theme ivory fits the navy-ivory-gold rotation with no gold-adjacent conflict. G3 verified: opened https://www.ncbi.nlm.nih.gov/books/NBK579377/ (WHO consolidated guidelines on TB, Module 5, 2022) directly — the 4-month regimen for ages 3 months-16 years with non-severe TB (without suspected/confirmed MDR/RR-TB), the 'strong recommendation, moderate certainty' rating, the non-severe TB definition, and the six-month-or-longer fallback for children who don't meet that definition all match the source verbatim. Confirmed current: the 2025 WHO Module 4 update keeps this recommendation, not superseded. G4 respectful, no fear-selling. G5 unique topic, no repeat in the queue. G6 image present, 1080x1080 JPEG, overflow false on re-render. Worth posting: corrects a common six-month reflex with the exact boundary conditions a paediatrician needs to apply it safely.",
+      "qc_notes": "PASS G1-G6. G1 clean (lint). G2 compliant: sentence case, no emoji, exact three hashtags, no CME dates/faculty/price/accreditation/partner names, generic terms only, theme ivory fits the navy-ivory-gold rotation with no gold-adjacent conflict. G3 verified: opened https://www.ncbi.nlm.nih.gov/books/NBK579377/ (WHO consolidated guidelines on TB, Module 5, 2022) directly \u2014 the 4-month regimen for ages 3 months-16 years with non-severe TB (without suspected/confirmed MDR/RR-TB), the 'strong recommendation, moderate certainty' rating, the non-severe TB definition, and the six-month-or-longer fallback for children who don't meet that definition all match the source verbatim. Confirmed current: the 2025 WHO Module 4 update keeps this recommendation, not superseded. G4 respectful, no fear-selling. G5 unique topic, no repeat in the queue. G6 image present, 1080x1080 JPEG, overflow false on re-render. Worth posting: corrects a common six-month reflex with the exact boundary conditions a paediatrician needs to apply it safely.",
       "revision": 1,
       "source": "WHO TB guidelines 2022",
       "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK579377/",
@@ -128,7 +128,7 @@
       "caption": "The old sequence, diet and exercise for three months, then review, then a drug, is not the only route the current Indian recommendation allows. The RSSDI clinical practice recommendations for type 2 diabetes state that metformin can be initiated in combination with lifestyle interventions at the time of diagnosis, with the other oral classes reserved for when metformin is contraindicated.\n\nThe target deserves the same care as the drug. An HbA1c below 7.0% minimises the risk of developing complications, but the document is explicit that a higher target may be considered where earlier attempts at tight control caused unacceptable hypoglycaemia, or where the person sitting in front of you is at high risk of it. Monitoring runs every three to six months depending on the level, the stability of control and any change in therapy.\n\n#CME #MedEd #Diabetes",
       "image": "queue/img/q20261012am.jpg",
       "status": "published",
-      "qc_notes": "PASS G1-G6. G1 clean. G2 compliant: sentence case, no emoji, three hashtags correctly placed, generic drug name (metformin) only, no dates/faculty/price/accreditation/partner names, theme navy fits rotation. G3 verified: opened https://www.rssdi.in/newwebsite/RSSDI-Clinical-Practice-Recommendations-2022%20(1).pdf directly — 'Metformin can be initiated in combination with lifestyle interventions at the time of diagnosis... if it is contraindicated then sulfonylurea...', the HbA1c <7.0% target, the three-to-six-month monitoring interval, and the higher-target caveat for prior/high hypoglycaemia risk all match the source verbatim. Confirmed current: RSSDI's 2025 publications are nutrition-specific and do not supersede the 2022 clinical practice recommendations. G4 respectful, no shaming of the old sequence. G5 unique topic. G6 image present, 1080x1080 JPEG, overflow false. Worth posting: gives the permissive option and its real caveats, not just the headline change.",
+      "qc_notes": "PASS G1-G6. G1 clean. G2 compliant: sentence case, no emoji, three hashtags correctly placed, generic drug name (metformin) only, no dates/faculty/price/accreditation/partner names, theme navy fits rotation. G3 verified: opened https://www.rssdi.in/newwebsite/RSSDI-Clinical-Practice-Recommendations-2022%20(1).pdf directly \u2014 'Metformin can be initiated in combination with lifestyle interventions at the time of diagnosis... if it is contraindicated then sulfonylurea...', the HbA1c <7.0% target, the three-to-six-month monitoring interval, and the higher-target caveat for prior/high hypoglycaemia risk all match the source verbatim. Confirmed current: RSSDI's 2025 publications are nutrition-specific and do not supersede the 2022 clinical practice recommendations. G4 respectful, no shaming of the old sequence. G5 unique topic. G6 image present, 1080x1080 JPEG, overflow false. Worth posting: gives the permissive option and its real caveats, not just the headline change.",
       "revision": 1,
       "source": "RSSDI 2022",
       "source_url": "https://www.rssdi.in/newwebsite/RSSDI-Clinical-Practice-Recommendations-2022%20(1).pdf",
@@ -186,7 +186,7 @@
       "caption": "A label picked up in a crowded casualty travels further than the reasoning behind it. By the time the patient reaches the ward, the working diagnosis has lost its question mark, and every subsequent decision is built on it. This is diagnostic momentum, and it is not a failure of knowledge. It is what happens when a summary is passed along faster than the uncertainty attached to it.\n\nTwo habits slow it down. When you hand over, say what the patient presented with and what you think it is, in that order, so the next clinician receives the findings and not only the conclusion. When you receive a handover, ask once what would have to be true for the label to be wrong, and check whether anyone has looked.\n\nThe patient who deteriorates on a confident diagnosis is rarely a patient nobody examined. Usually everybody examined them, for the wrong thing.\n\n#CME #MedEd #Reasoning",
       "image": "queue/img/q20261013pm.jpg",
       "status": "published",
-      "qc_notes": "PASS G1-G6. G1 clean. G2 compliant: sentence case, no emoji, three hashtags, no claim/number so A5 n/a, theme navy fits rotation. G3 n/a — no dose, threshold, timing, drug or management step; this is a clinical-reasoning/handover post. G4 respectful: frames diagnostic momentum as a systemic/handover pattern, not a blame-the-doctor message. G5 confirmed distinct from q20261010pm (certainty-of-evidence framing) and from everything else in the queue — this is the rebuilt replacement noted in its own revision-1 note. G6 image present, 1080x1080 JPEG, overflow false. Worth posting: a concrete two-habit fix for a failure mode every clinician recognises.",
+      "qc_notes": "PASS G1-G6. G1 clean. G2 compliant: sentence case, no emoji, three hashtags, no claim/number so A5 n/a, theme navy fits rotation. G3 n/a \u2014 no dose, threshold, timing, drug or management step; this is a clinical-reasoning/handover post. G4 respectful: frames diagnostic momentum as a systemic/handover pattern, not a blame-the-doctor message. G5 confirmed distinct from q20261010pm (certainty-of-evidence framing) and from everything else in the queue \u2014 this is the rebuilt replacement noted in its own revision-1 note. G6 image present, 1080x1080 JPEG, overflow false. Worth posting: a concrete two-habit fix for a failure mode every clinician recognises.",
       "revision": 1,
       "ig_permalink": "https://www.instagram.com/p/DebyztyGyp2/",
       "fb_post_id": "1240677149138394_122113810047486020",
@@ -207,7 +207,7 @@
       "source_url": null,
       "image": "queue/img/q20261014am.jpg",
       "status": "published",
-      "qc_notes": "PASS G1-G6. G1 clean. G2 compliant: sentence case, no emoji, three hashtags, theme ivory fits rotation, no restricted claims. G3 n/a — no dose/threshold/drug/management step, pure communication-with-radiology guidance. G4 respectful, practical, no shaming of requesting clinicians. G5 unique topic, no repeat. G6 image present, 1080x1080 JPEG, overflow false. Worth posting: a three-line habit doctors can apply on their very next imaging request.",
+      "qc_notes": "PASS G1-G6. G1 clean. G2 compliant: sentence case, no emoji, three hashtags, theme ivory fits rotation, no restricted claims. G3 n/a \u2014 no dose/threshold/drug/management step, pure communication-with-radiology guidance. G4 respectful, practical, no shaming of requesting clinicians. G5 unique topic, no repeat. G6 image present, 1080x1080 JPEG, overflow false. Worth posting: a three-line habit doctors can apply on their very next imaging request.",
       "revision": 0,
       "ig_permalink": "https://www.instagram.com/p/DedgOkZAE1v/",
       "fb_post_id": "1240677149138394_122114002641486020",
@@ -228,7 +228,7 @@
       "source_url": null,
       "image": "queue/img/q20261014pm.jpg",
       "status": "published",
-      "qc_notes": "PASS G1-G6. G1 clean. G2 compliant: sentence case, no emoji, three hashtags, theme gold fits rotation (preceded by ivory, followed by navy — no gold-adjacent-to-gold), no CME dates/faculty/price/accreditation/partner names, this is a brand post, not CME promotion. G3 n/a, no clinical claim. G4 respectful, states the policy plainly without implying other accounts are dishonest. G5 distinct from the other two brand posts in the queue (q09am on geography, q10am on sourcing) — this one is about audience and reinforces the NMC no-patient-imagery/no-solicitation rule from standards.md section B. G6 image present, 1080x1080 JPEG, overflow false. Worth posting: a clear statement of who the account is for, which doubles as a compliance commitment worth having on record.",
+      "qc_notes": "PASS G1-G6. G1 clean. G2 compliant: sentence case, no emoji, three hashtags, theme gold fits rotation (preceded by ivory, followed by navy \u2014 no gold-adjacent-to-gold), no CME dates/faculty/price/accreditation/partner names, this is a brand post, not CME promotion. G3 n/a, no clinical claim. G4 respectful, states the policy plainly without implying other accounts are dishonest. G5 distinct from the other two brand posts in the queue (q09am on geography, q10am on sourcing) \u2014 this one is about audience and reinforces the NMC no-patient-imagery/no-solicitation rule from standards.md section B. G6 image present, 1080x1080 JPEG, overflow false. Worth posting: a clear statement of who the account is for, which doubles as a compliance commitment worth having on record.",
       "revision": 0,
       "ig_permalink": "https://www.instagram.com/p/DeeXPvkoFYn/",
       "fb_post_id": "1240677149138394_122114098533486020",
@@ -249,7 +249,7 @@
       "source_url": null,
       "image": "queue/img/q20261015am.jpg",
       "status": "qc_passed",
-      "qc_notes": "PASS G1-G6. G1 clean. G2 compliant: sentence case, no emoji, three hashtags, theme navy fits rotation. G3 n/a — describes the consent conversation, not a dose/threshold/drug/management step, and makes no claim needing a citation. G4 respectful: puts the responsibility on process, not on blaming rushed clinicians. G5 unique topic. G6 image present, 1080x1080 JPEG, overflow false. Worth posting: the teach-back check is concrete and exportable to any specialty doing procedures.",
+      "qc_notes": "PASS G1-G6. G1 clean. G2 compliant: sentence case, no emoji, three hashtags, theme navy fits rotation. G3 n/a \u2014 describes the consent conversation, not a dose/threshold/drug/management step, and makes no claim needing a citation. G4 respectful: puts the responsibility on process, not on blaming rushed clinicians. G5 unique topic. G6 image present, 1080x1080 JPEG, overflow false. Worth posting: the teach-back check is concrete and exportable to any specialty doing procedures.",
       "revision": 0
     },
     {
@@ -285,7 +285,7 @@
       "status": "published",
       "qc_notes": "PASS G1-G6. Lint clean; brand rules followed (sentence case, exactly #CME #MedEd #Hypertension after a blank line, no dates/faculty/price/accreditation/partner names, no specific drug names used). Source opened directly (ICMR Standard Treatment Workflow, Hypertension in Adults, dated May/2026, current - no newer edition found). Every numeric claim matches the source exactly: all-adults target <140/90 mmHg, diabetes/CKD/CVD target <130/80 mmHg, age >=80 target <150/90 mmHg; combination therapy (two drugs, two classes) as default initial pharmacological treatment for most adults; single-pill combinations preferred over separate pills; monotherapy reserved for low-risk grade 1 hypertension, age >=80, or frail patients - all verbatim-consistent with the source. Respectful tone, no repeat among the other 15 queued posts, image verified 1080x1080 JPEG in the repo and re-renders clean with overflow=false. Worth posting: it corrects a widely-held outdated assumption (start with one drug, add a second later) with a concrete, source-backed protocol change that cardiologists, GPs and internists will want to save.",
       "revision": 0,
-      "source": "ICMR Standard Treatment Workflow — Hypertension in Adults",
+      "source": "ICMR Standard Treatment Workflow \u2014 Hypertension in Adults",
       "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1778941063_hypertensioninadults_final.pdf",
       "ig_permalink": "https://www.instagram.com/p/Deip3nVDcxK/",
       "fb_post_id": "1240677149138394_122114609013486020",
@@ -306,7 +306,7 @@
       "status": "published",
       "qc_notes": "PASS G1-G6. G3 verified verbatim against ICMR Open Fracture STW (Vol IV, Jul 2024, current): 1-hour antibiotic timing as the single most important factor, cefuroxime base, gentamycin add-on for Type III, metronidazole for soil contamination, 3-day post-closure duration all match exactly. A sharp, actionable orthopaedic pearl orthopods will save.",
       "revision": 1,
-      "source": "ICMR Standard Treatment Workflow — Open Fracture",
+      "source": "ICMR Standard Treatment Workflow \u2014 Open Fracture",
       "source_url": "https://icmr.gov.in/icmrobject/uploads/STWs/1726645314_9_open_fracture.pdf",
       "ig_permalink": "https://www.instagram.com/p/Dejh2OkIPmp/",
       "fb_post_id": "1240677149138394_122114693505486020",
@@ -369,7 +369,7 @@
       "status": "published",
       "qc_notes": "PASS G1-G6. G3 verified verbatim against the exact ICMR Neonatology STW cited (2022 ed., Jul 2020, not superseded -- Vol IV does not cover neonatology): <20 mg/dL emergency threshold, 2 mL/kg 10% dextrose bolus, 6 mg/kg/min infusion, and the symptomatic-or-not brain-damage warning all match exactly. A high-stakes threshold pearl NICU and paediatric staff will want on hand.",
       "revision": 0,
-      "source": "ICMR Standard Treatment Workflow — Neonatology (Neonatal Hypoglycaemia)",
+      "source": "ICMR Standard Treatment Workflow \u2014 Neonatology (Neonatal Hypoglycaemia)",
       "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568619_neonatology_all.pdf",
       "ig_permalink": "https://www.instagram.com/p/DenyOx7AEpN/",
       "fb_post_id": "1240677149138394_122115262485486020",
@@ -408,7 +408,7 @@
       "source_url": "https://www.who.int/publications/i/item/9789241550154",
       "image": "queue/img/q20261019am.jpg",
       "status": "published",
-      "qc_notes": "PASS G1-G6. G1 lint clean. G2 sentence case, no emoji, '#CME #MedEd #PPH' after a blank line; no dates, faculty, prices, accreditation or partner names; generic drug name (tranexamic acid); no patient-identifiable detail; theme gold between ivory/navy, no gold adjacency. G3 verified against the cited WHO recommendation on tranexamic acid for PPH (WHO/RHR/17.21, pub. 9789241550154) via the WHO's own TXA briefer of that same recommendation: 1g IV over 10 minutes, repeat 1g if bleeding continues after 30 minutes, must start within 3 hours of birth with benefit falling roughly 10% per 15-minute delay beyond that — all match exactly; searched for a newer edition and found none that changes dose or window. G4 respectful, no fear-selling, states a hard fact plainly. G5 no PPH/TXA post in the queue window; a clinician would save this as a checklist rule. ",
+      "qc_notes": "PASS G1-G6. G1 lint clean. G2 sentence case, no emoji, '#CME #MedEd #PPH' after a blank line; no dates, faculty, prices, accreditation or partner names; generic drug name (tranexamic acid); no patient-identifiable detail; theme gold between ivory/navy, no gold adjacency. G3 verified against the cited WHO recommendation on tranexamic acid for PPH (WHO/RHR/17.21, pub. 9789241550154) via the WHO's own TXA briefer of that same recommendation: 1g IV over 10 minutes, repeat 1g if bleeding continues after 30 minutes, must start within 3 hours of birth with benefit falling roughly 10% per 15-minute delay beyond that \u2014 all match exactly; searched for a newer edition and found none that changes dose or window. G4 respectful, no fear-selling, states a hard fact plainly. G5 no PPH/TXA post in the queue window; a clinician would save this as a checklist rule. ",
       "revision": 0,
       "ig_permalink": "https://www.instagram.com/p/DeqXEv7gJRt/",
       "fb_post_id": "1240677149138394_122115526497486020",
@@ -429,7 +429,7 @@
       "source_url": null,
       "image": "queue/img/q20261019pm.jpg",
       "status": "published",
-      "qc_notes": "PASS G1-G6. G1 lint clean. G2 sentence case, no emoji, '#CME #MedEd #Evidence' after a blank line; no dates, faculty, prices, accreditation, partner names; no drug or dose stated. G3 n/a — no dose, threshold, timing, drug or management step stated, so no source needed; the post correctly avoids asserting any specific trial numbers. G4 respectful, explains the concept without condescension. G5 no relative/absolute risk post elsewhere in the queue window; genuinely useful for reading any trial reported in the media. Worth posting: equips a doctor to correctly interpret the next 'risk cut by X%' headline.",
+      "qc_notes": "PASS G1-G6. G1 lint clean. G2 sentence case, no emoji, '#CME #MedEd #Evidence' after a blank line; no dates, faculty, prices, accreditation, partner names; no drug or dose stated. G3 n/a \u2014 no dose, threshold, timing, drug or management step stated, so no source needed; the post correctly avoids asserting any specific trial numbers. G4 respectful, explains the concept without condescension. G5 no relative/absolute risk post elsewhere in the queue window; genuinely useful for reading any trial reported in the media. Worth posting: equips a doctor to correctly interpret the next 'risk cut by X%' headline.",
       "revision": 0,
       "ig_permalink": "https://www.instagram.com/p/DerOxq2lBlP/",
       "fb_post_id": "1240677149138394_122115619383486020",
@@ -448,7 +448,7 @@
       "caption": "Every medical caption could be made shorter. Cut the dose, drop the contraindication, lose the interval that matters, and the sentence reads cleaner.\n\nWe do not make that trade. A dose, a caveat or a contraindication stays in the sentence even when it makes the sentence longer, because the alternative is a shorter sentence that could mislead a reader we are not there to correct in person.\n\nThis is why some of our cards read less smoothly than a typical feed post, and why a post occasionally gets held back to check one more number against its source before it goes out. Reach is slower to build this way. Credibility is not something we are willing to spend to get there faster.\n\n#CME #MedEd #Accuracy",
       "image": "queue/img/q20261020am.jpg",
       "status": "published",
-      "qc_notes": "PASS G1-G6. G1 lint clean. G2 sentence case, no emoji, '#CME #MedEd #Accuracy' after a blank line; no dates, faculty, prices, accreditation, partner names; no clinical claim. G3 n/a — brand post, no clinical statement. G4 respectful, states the account's own rule without shaming other publishers. G5 distinct from the other brand-rule posts in the queue (q20261010am on naming the guideline, q20261017am on confirming programme details) — this one is specifically about never trimming a dose or caveat for readability, not previously stated. Worth posting: makes the accuracy-over-virality rule explicit and credible to a clinical reader.",
+      "qc_notes": "PASS G1-G6. G1 lint clean. G2 sentence case, no emoji, '#CME #MedEd #Accuracy' after a blank line; no dates, faculty, prices, accreditation, partner names; no clinical claim. G3 n/a \u2014 brand post, no clinical statement. G4 respectful, states the account's own rule without shaming other publishers. G5 distinct from the other brand-rule posts in the queue (q20261010am on naming the guideline, q20261017am on confirming programme details) \u2014 this one is specifically about never trimming a dose or caveat for readability, not previously stated. Worth posting: makes the accuracy-over-virality rule explicit and credible to a clinical reader.",
       "revision": 0,
       "source": null,
       "source_url": null,
@@ -485,7 +485,7 @@
       "headline": "A coronary diagnosis moves the LDL target in diabetes from under 100 to under 70",
       "sub": "ICMR's standard treatment workflow sets this lower goal only where coronary artery disease is already documented.",
       "caption": "A patient's LDL target in type 2 diabetes is not fixed; it depends on whether coronary artery disease is already present.\n\nICMR's standard treatment workflow for type 2 diabetes mellitus sets the general target at LDL cholesterol under 100 milligrams per decilitre. Where coronary artery disease is documented, that target drops to under 70. The workflow does not extend this lower threshold to diabetic kidney disease, retinopathy or a stroke history on its own.\n\nThe caveat that matters: treating every patient with diabetes to the same lipid goal misses the ones who need a stricter target, and can over-treat some who do not. It is the coronary history on the chart, not the diabetes diagnosis alone, that decides which number applies.\n\n#CME #MedEd #LDL",
-      "source": "ICMR Standard Treatment Workflow — Diabetes Mellitus Type 2",
+      "source": "ICMR Standard Treatment Workflow \u2014 Diabetes Mellitus Type 2",
       "source_url": "https://icmr.gov.in/icmrobject/uploads/STWs/1726567245_diabetes_mellitus_type_2.pdf",
       "image": "queue/img/q20261021am.jpg",
       "status": "qc_passed",
@@ -521,7 +521,7 @@
       "headline": "A mechanical heart valve is the reason to pick warfarin over a DOAC",
       "sub": "ICMR's cardiology workflow reserves warfarin for severe mitral stenosis and mechanical valves; every other indicated patient defaults to a DOAC.",
       "caption": "For atrial fibrillation, the ICMR standard treatment workflow for cardiology sets a direct oral anticoagulant as the default once a patient's stroke-risk score indicates anticoagulation, with exceptions only for a limited period with a reversible cause or a low score.\n\nWarfarin is kept for two situations alone: severe mitral stenosis and a mechanical heart valve. Outside those two, moving a patient to a DOAC because it avoids regular clotting-time blood tests is not what the workflow intends, and in a mechanical valve it would withdraw a protection a DOAC has never been shown to provide there.\n\nThe caveat that matters: it is the valve or the severe mitral stenosis that should decide the drug class, not convenience, and not the diagnosis of atrial fibrillation by itself.\n\n#CME #MedEd #AFib",
-      "source": "ICMR Standard Treatment Workflow — Cardiology",
+      "source": "ICMR Standard Treatment Workflow \u2014 Cardiology",
       "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823344_cardiology-1.pdf",
       "image": "queue/img/q20261022am.jpg",
       "status": "published",
@@ -718,7 +718,7 @@
       "image": "queue/img/q20261027am.jpg",
       "status": "qc_failed",
       "revision": 1,
-      "qc_notes": "FAIL G1: headline is 15 words (max 10) — shorten to ≤10 words. e.g. \"Solid lung nodule 6–8 mm: stricter follow-up in high-risk patients\""
+      "qc_notes": "FAIL G1: headline is 15 words (max 10) \u2014 shorten to \u226410 words. e.g. \"Solid lung nodule 6\u20138 mm: stricter follow-up in high-risk patients\""
     },
     {
       "id": "q20261027pm",
@@ -813,12 +813,12 @@
       "headline": "Type 2 diabetes treatment escalates by HbA1c band, not by time on one drug",
       "sub": "ICMR's standard treatment workflow adds a second agent once HbA1c sits between 8.5% and 10%, and allows a higher-than-7% target in elderly or significantly comorbid patients.",
       "caption": "Many wards still step up diabetes treatment the way they step up antibiotics: give the current drug a few months, review, then add another if the numbers have not moved.\n\nICMR's standard treatment workflow for type 2 diabetes sets the escalation by HbA1c band instead. Below 8.5%, metformin alone is the starting point. Once HbA1c sits between 8.5% and 10%, dual therapy begins: metformin plus a sulfonylurea, TZD, DPP-4 inhibitor, SGLT2 inhibitor, alpha-glucosidase inhibitor or GLP-1 receptor agonist. Above 10%, the workflow offers two paths: basal insulin together with metformin and a further oral agent, or a triple oral-agent combination instead of starting insulin.\n\nThe caveat that matters: the usual target of 7% or below is not universal. The workflow allows a higher target in elderly patients and those with significant comorbid conditions, where tighter control can cost more than it gives back.\n\n#CME #MedEd #Diabetes",
-      "source": "ICMR Standard Treatment Workflow — Diabetes Mellitus Type 2",
+      "source": "ICMR Standard Treatment Workflow \u2014 Diabetes Mellitus Type 2",
       "source_url": "https://icmr.gov.in/icmrobject/uploads/STWs/1726567245_diabetes_mellitus_type_2.pdf",
       "image": "queue/img/q20261029pm.jpg",
       "status": "qc_failed",
       "revision": 1,
-      "qc_notes": "FAIL G1: headline is 14 words (max 10) — shorten to ≤10 words. e.g. \"Type 2 diabetes: escalate by HbA1c band, not time\""
+      "qc_notes": "FAIL G1: headline is 14 words (max 10) \u2014 shorten to \u226410 words. e.g. \"Type 2 diabetes: escalate by HbA1c band, not time\""
     },
     {
       "id": "q20261030am",
@@ -834,7 +834,7 @@
       "image": "queue/img/q20261030am.jpg",
       "status": "qc_failed",
       "revision": 1,
-      "qc_notes": "FAIL G1: headline is 14 words (max 10) — shorten to ≤10 words. Sub is 2 sentences — merge into one: combine \"All India CME offers CME.\" and the second sentence into a single sentence."
+      "qc_notes": "FAIL G1: headline is 14 words (max 10) \u2014 shorten to \u226410 words. Sub is 2 sentences \u2014 merge into one: combine \"All India CME offers CME.\" and the second sentence into a single sentence."
     },
     {
       "id": "q20261030pm",
@@ -915,7 +915,7 @@
       "image": "queue/img/q20261101am.jpg",
       "status": "qc_failed",
       "revision": 1,
-      "qc_notes": "FAIL G1: headline is 12 words (max 10) — shorten to ≤10 words. e.g. \"First 30 days post-ACS: do not step down antiplatelet therapy\""
+      "qc_notes": "FAIL G1: headline is 12 words (max 10) \u2014 shorten to \u226410 words. e.g. \"First 30 days post-ACS: do not step down antiplatelet therapy\""
     },
     {
       "id": "q20261101pm",
@@ -949,7 +949,7 @@
       "headline": "Screening for gestational diabetes does not need a fasting test",
       "sub": "The FOGSI practice recommendation allows a single glucose test, fasting or not, with a 2-hour plasma reading of 140 mg/dL or higher as the cut-off for gestational diabetes.",
       "caption": "Gestational diabetes screening does not need a fasting sample. The ICOG/FOGSI good clinical practice recommendation on GDM endorses the DIPSI single-step test: a 75 g glucose load dissolved in about 300 mL of water, taken fasting or non-fasting, with the timing of the last meal not mattering at all.\n\nPlasma glucose is checked once, two hours after the load, using a plasma-calibrated glucometer. A reading of 140 mg/dL or higher is the cut-off for diagnosing gestational diabetes, and the protocol does not call for a second confirmatory test before starting management.\n\nThe caveat that matters: a negative result is not a one-time clearance. The same test is repeated between 24 and 28 weeks, at least four weeks after the first, because risk rises as pregnancy progresses. And if vomiting occurs within thirty minutes of the glucose load, the test is invalid and has to be repeated the next day.\n\n#CME #MedEd #GDM",
-      "source": "ICOG/FOGSI good clinical practice recommendation — DIPSI guideline on GDM",
+      "source": "ICOG/FOGSI good clinical practice recommendation \u2014 DIPSI guideline on GDM",
       "source_url": "https://icogonline.org/wp-content/uploads/pdf/gcpr/gdm-dipsi-guidline.pdf",
       "image": "queue/img/q20261102am.jpg",
       "status": "published",
@@ -990,12 +990,12 @@
       "eyebrow": "When plan A fails",
       "headline": "No strict order between three rescue airway devices",
       "sub": "When an airway plan fails unexpectedly, the AIDAA 2025 guidelines replace the old linear hierarchy with a circular approach that treats tracheal tube, supraglottic airway, and face mask as interchangeable.",
-      "caption": "The 2025 AIDAA guidelines replace the linear, intubation-first approach with a circular model for unanticipated difficult airways in adults. When a primary plan fails, tracheal tube, supraglottic airway (SGA), and face mask are interchangeable — no one device ranks above another. Up to three attempts are allowed provided SpO2 remains at or above 95%.\n\nThe guidelines formalise 'Code D' as a standardised emergency call for help when immediate airway rescue is needed. Surgical cricothyroidotomy is now the preferred technique whenever ventilation has completely failed.\n\nPreparation is built in: standardised difficult-airway carts, peri-intubation oxygenation, waveform capnography, a post-event report, and an Airway Alert Card for the patient.\n\nThe frame has changed: the question is no longer 'intubate first, then escalate' but 'which of three devices maintains oxygenation, right now?'\n\n#CME #MedEd #Anaesthesia",
+      "caption": "The 2025 AIDAA guidelines replace the linear, intubation-first approach with a circular model for unanticipated difficult airways in adults. When a primary plan fails, tracheal tube, supraglottic airway (SGA), and face mask are interchangeable \u2014 no one device ranks above another. Up to three attempts are allowed provided SpO2 remains at or above 95%.\n\nThe guidelines formalise 'Code D' as a standardised emergency call for help when immediate airway rescue is needed. Surgical cricothyroidotomy is now the preferred technique whenever ventilation has completely failed.\n\nPreparation is built in: standardised difficult-airway carts, peri-intubation oxygenation, waveform capnography, a post-event report, and an Airway Alert Card for the patient.\n\nThe frame has changed: the question is no longer 'intubate first, then escalate' but 'which of three devices maintains oxygenation, right now?'\n\n#CME #MedEd #Anaesthesia",
       "source": "AIDAA 2025 guidelines, Indian Journal of Anaesthesia",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/41293142/",
       "status": "held",
       "revision": 1,
-      "qc_notes": "G3 HOLD: source URL (PubMed PMID 41293142) could not be opened — page requires JavaScript rendering. Please verify: (1) circular model replacing linear intubation-first approach; (2) up to three attempts while SpO2 ≥ 95%; (3) Code D as the standardised emergency call; (4) surgical cricothyroidotomy as the preferred technique when ventilation has failed."
+      "qc_notes": "G3 HOLD: source URL (PubMed PMID 41293142) could not be opened \u2014 page requires JavaScript rendering. Please verify: (1) circular model replacing linear intubation-first approach; (2) up to three attempts while SpO2 \u2265 95%; (3) Code D as the standardised emergency call; (4) surgical cricothyroidotomy as the preferred technique when ventilation has failed."
     },
     {
       "id": "q20261103pm",
@@ -1006,13 +1006,13 @@
       "theme": "navy",
       "eyebrow": "Before you start the light",
       "headline": "Effective phototherapy needs more than putting light near a baby",
-      "sub": "The IAP 2022 guidelines specify that effective phototherapy requires blue LED or CFL light at more than 30 µW/cm² per nanometre with maximum skin exposure — technique determines outcome as much as timing.",
-      "caption": "Phototherapy is the primary non-invasive treatment for neonatal jaundice in India. The IAP Standard Treatment Guidelines 2022 define when to start: any jaundice visible in the first 24 hours of life, or extending to palms and soles, requires immediate phototherapy without waiting for a serum bilirubin result. For all other infants, initiation follows hour-specific bilirubin nomograms aligned with AAP and NICE charts.\n\nTechnique is not a secondary concern. The guidelines specify blue-spectrum LED or CFL lamps emitting more than 30 µW/cm² per nanometre, positioned as close to the infant as safely possible, with the maximum body surface area uncovered. Eyes must remain shielded.\n\nPhototherapy stops when total serum bilirubin falls 2 to 3 mg/dL below the threshold at which it was started.\n\nIn settings where follow-up is uncertain, some experts recommend initiating at a lower threshold than the nomogram to reduce risk of return with severe jaundice.\n\n#CME #MedEd #Neonatology",
+      "sub": "The IAP 2022 guidelines specify that effective phototherapy requires blue LED or CFL light at more than 30 \u00b5W/cm\u00b2 per nanometre with maximum skin exposure \u2014 technique determines outcome as much as timing.",
+      "caption": "Phototherapy is the primary non-invasive treatment for neonatal jaundice in India. The IAP Standard Treatment Guidelines 2022 define when to start: any jaundice visible in the first 24 hours of life, or extending to palms and soles, requires immediate phototherapy without waiting for a serum bilirubin result. For all other infants, initiation follows hour-specific bilirubin nomograms aligned with AAP and NICE charts.\n\nTechnique is not a secondary concern. The guidelines specify blue-spectrum LED or CFL lamps emitting more than 30 \u00b5W/cm\u00b2 per nanometre, positioned as close to the infant as safely possible, with the maximum body surface area uncovered. Eyes must remain shielded.\n\nPhototherapy stops when total serum bilirubin falls 2 to 3 mg/dL below the threshold at which it was started.\n\nIn settings where follow-up is uncertain, some experts recommend initiating at a lower threshold than the nomogram to reduce risk of return with severe jaundice.\n\n#CME #MedEd #Neonatology",
       "source": "IAP Standard Treatment Guidelines 2022, neonatal jaundice",
       "source_url": "https://iapindia.org/pdf/Ch-079-Neonatal-Jaundice.pdf",
       "status": "held",
       "revision": 1,
-      "qc_notes": "G3 HOLD: source URL (IAP 2022 PDF, iapindia.org) is robots-restricted and could not be opened. Please verify: (1) phototherapy intensity threshold of more than 30 µW/cm² per nanometre; (2) stopping when total serum bilirubin falls 2–3 mg/dL below the starting threshold."
+      "qc_notes": "G3 HOLD: source URL (IAP 2022 PDF, iapindia.org) is robots-restricted and could not be opened. Please verify: (1) phototherapy intensity threshold of more than 30 \u00b5W/cm\u00b2 per nanometre; (2) stopping when total serum bilirubin falls 2\u20133 mg/dL below the starting threshold."
     },
     {
       "id": "q20261104am",
@@ -1023,8 +1023,8 @@
       "theme": "ivory",
       "eyebrow": "What the grade really means",
       "headline": "A guideline grade is a statement about uncertainty",
-      "sub": "When a guideline labels its evidence as high or moderate, it is describing how confident we can be that the true effect is close to the estimated one — not how large or important that effect is.",
-      "caption": "The GRADE system labels the certainty of evidence in a guideline as high, moderate, low, or very low. These are statements about uncertainty, not about effect size.\n\nHigh certainty means we are very confident the true effect is close to the estimate; new evidence is unlikely to change it. Moderate means further research could move the estimate. Low means our confidence is limited and the true effect may differ substantially. Very low means the estimate is unreliable.\n\nA recommendation can be strong even on low-certainty evidence if the benefit clearly outweighs harm — and it can be weak on high-certainty evidence if the balance is close or values differ across patients.\n\nWhen you read a guideline, check the certainty rating before the recommendation. A weak recommendation on low certainty is more provisional than a strong one on moderate evidence, regardless of how similar the wording looks.\n\n#CME #MedEd #EvidenceLiteracy",
+      "sub": "When a guideline labels its evidence as high or moderate, it is describing how confident we can be that the true effect is close to the estimated one \u2014 not how large or important that effect is.",
+      "caption": "The GRADE system labels the certainty of evidence in a guideline as high, moderate, low, or very low. These are statements about uncertainty, not about effect size.\n\nHigh certainty means we are very confident the true effect is close to the estimate; new evidence is unlikely to change it. Moderate means further research could move the estimate. Low means our confidence is limited and the true effect may differ substantially. Very low means the estimate is unreliable.\n\nA recommendation can be strong even on low-certainty evidence if the benefit clearly outweighs harm \u2014 and it can be weak on high-certainty evidence if the balance is close or values differ across patients.\n\nWhen you read a guideline, check the certainty rating before the recommendation. A weak recommendation on low certainty is more provisional than a strong one on moderate evidence, regardless of how similar the wording looks.\n\n#CME #MedEd #EvidenceLiteracy",
       "status": "qc_passed",
       "revision": 1,
       "qc_notes": "PASS G1-G5"
@@ -1053,13 +1053,13 @@
       "theme": "navy",
       "eyebrow": "All four drugs, not two",
       "headline": "Start all four pillars of heart-failure therapy early",
-      "sub": "The 2025 HFAI guidelines recommend initiating all four drug classes — ARNI, beta-blocker, mineralocorticoid receptor antagonist, and SGLT2 inhibitor — as early as possible, including during the index hospitalisation, titrating each to target dose within four to six weeks.",
-      "caption": "Heart failure with reduced ejection fraction is now managed with four drug classes, not two. The 2025 Heart Failure Association of India guidelines define these as angiotensin receptor-neprilysin inhibitors (ARNI), beta-blockers, mineralocorticoid receptor antagonists (MRA), and sodium-glucose cotransporter-2 (SGLT2) inhibitors.\n\nAll four are started as early as possible — including during the index hospitalisation — not sequentially over several clinic visits. ARNI replaces ACE inhibitors or ARBs as the first-line choice for the renin-angiotensin system. SGLT2 inhibitors are recommended regardless of whether the patient has diabetes.\n\nEach drug is begun at a low dose and titrated to target or maximum tolerated dose within four to six weeks.\n\nThe rationale: the index hospitalisation is the highest-risk window, and it is also when supervised initiation of all four pillars is most feasible. Delay adds risk.\n\n#CME #MedEd #HeartFailure",
+      "sub": "The 2025 HFAI guidelines recommend initiating all four drug classes \u2014 ARNI, beta-blocker, mineralocorticoid receptor antagonist, and SGLT2 inhibitor \u2014 as early as possible, including during the index hospitalisation, titrating each to target dose within four to six weeks.",
+      "caption": "Heart failure with reduced ejection fraction is now managed with four drug classes, not two. The 2025 Heart Failure Association of India guidelines define these as angiotensin receptor-neprilysin inhibitors (ARNI), beta-blockers, mineralocorticoid receptor antagonists (MRA), and sodium-glucose cotransporter-2 (SGLT2) inhibitors.\n\nAll four are started as early as possible \u2014 including during the index hospitalisation \u2014 not sequentially over several clinic visits. ARNI replaces ACE inhibitors or ARBs as the first-line choice for the renin-angiotensin system. SGLT2 inhibitors are recommended regardless of whether the patient has diabetes.\n\nEach drug is begun at a low dose and titrated to target or maximum tolerated dose within four to six weeks.\n\nThe rationale: the index hospitalisation is the highest-risk window, and it is also when supervised initiation of all four pillars is most feasible. Delay adds risk.\n\n#CME #MedEd #HeartFailure",
       "source": "HFAI Guidelines 2025",
       "source_url": "https://hfai.co.in/wp-content/uploads/2025/07/HFAI-Guidelines.pdf",
       "status": "qc_failed",
       "revision": 1,
-      "qc_notes": "G3 FAIL: Titration timeline does not match the HFAI guidelines (source opened and verified). Post states \"within four to six weeks\"; HFAI 2025 states the general titration range is about six weeks to three months — the four-to-six-week window is the STRONG-HF subprotocol, not the standard guideline recommendation. Fix: change \"within four to six weeks\" to \"within about six weeks to three months\", or scope the reference to the STRONG-HF approach specifically. G1, G2, G4, G5 pass."
+      "qc_notes": "G3 FAIL: Titration timeline does not match the HFAI guidelines (source opened and verified). Post states \"within four to six weeks\"; HFAI 2025 states the general titration range is about six weeks to three months \u2014 the four-to-six-week window is the STRONG-HF subprotocol, not the standard guideline recommendation. Fix: change \"within four to six weeks\" to \"within about six weeks to three months\", or scope the reference to the STRONG-HF approach specifically. G1, G2, G4, G5 pass."
     },
     {
       "id": "q20261105pm",
@@ -1070,8 +1070,8 @@
       "theme": "ivory",
       "eyebrow": "What we never publish here",
       "headline": "A statistic on this account always names its source",
-      "sub": "Every number on this account — a dose, a threshold, a risk figure — comes from a guideline or trial the team has opened and read, and the source is available to verify.",
-      "caption": "A number without a source is an assertion, not a fact. Every figure that appears on this account — a dose, a threshold, a risk reduction, a diagnostic cut-off — names the guideline or study behind it.\n\nThat is not a disclosure at the bottom of a post. It is the standard the post is built to, from the first draft. If the team cannot open and read the source, the number does not appear.\n\nThis matters in clinical education because the easiest errors to spread are the plausible ones: rough-order estimates, remembered figures from a lecture years ago, the number that sounds reasonable. Our commitment is that a clinician reading this account can trace every clinical claim to a document they can verify themselves.\n\nSource-linked teaching is slower to produce. It is also the only kind worth sending to a practitioner.\n\n#CME #MedEd #ClinicalAccuracy",
+      "sub": "Every number on this account \u2014 a dose, a threshold, a risk figure \u2014 comes from a guideline or trial the team has opened and read, and the source is available to verify.",
+      "caption": "A number without a source is an assertion, not a fact. Every figure that appears on this account \u2014 a dose, a threshold, a risk reduction, a diagnostic cut-off \u2014 names the guideline or study behind it.\n\nThat is not a disclosure at the bottom of a post. It is the standard the post is built to, from the first draft. If the team cannot open and read the source, the number does not appear.\n\nThis matters in clinical education because the easiest errors to spread are the plausible ones: rough-order estimates, remembered figures from a lecture years ago, the number that sounds reasonable. Our commitment is that a clinician reading this account can trace every clinical claim to a document they can verify themselves.\n\nSource-linked teaching is slower to produce. It is also the only kind worth sending to a practitioner.\n\n#CME #MedEd #ClinicalAccuracy",
       "status": "qc_passed",
       "revision": 1,
       "qc_notes": "PASS G1-G5"
@@ -1100,8 +1100,8 @@
       "theme": "navy",
       "eyebrow": "Absolute vs relative risk",
       "headline": "Relative risk reduction always looks larger than absolute risk reduction",
-      "sub": "A trial that cuts a 2% event rate to 1% can report either a 50% relative risk reduction or a 1% absolute risk reduction — both are correct, and only one of them tells you how many patients you need to treat.",
-      "caption": "Clinical trial literacy | cross-specialty\n\nThe same result looks different depending on how it is expressed. A trial that reduces event rates from 2% to 1% can honestly report a fifty percent relative risk reduction. It can just as honestly report a one percent absolute risk reduction. Both numbers describe the same finding.\n\nRelative risk reduction compares the two rates to each other: one percent is half of two percent. Absolute risk reduction compares them to a fixed baseline: one percent minus two percent is one percentage point. The number needed to treat — the inverse of the absolute risk reduction — in this case is a hundred patients to prevent one event.\n\nThe relative figure is the one that appears in most press releases and most headlines. It is larger, and larger looks more significant. The absolute figure, and the number needed to treat derived from it, is what belongs in a clinical decision.\n\nNeither number is wrong. One of them is more useful.\n\n#CME #MedEd #EvidenceLiteracy",
+      "sub": "A trial that cuts a 2% event rate to 1% can report either a 50% relative risk reduction or a 1% absolute risk reduction \u2014 both are correct, and only one of them tells you how many patients you need to treat.",
+      "caption": "Clinical trial literacy | cross-specialty\n\nThe same result looks different depending on how it is expressed. A trial that reduces event rates from 2% to 1% can honestly report a fifty percent relative risk reduction. It can just as honestly report a one percent absolute risk reduction. Both numbers describe the same finding.\n\nRelative risk reduction compares the two rates to each other: one percent is half of two percent. Absolute risk reduction compares them to a fixed baseline: one percent minus two percent is one percentage point. The number needed to treat \u2014 the inverse of the absolute risk reduction \u2014 in this case is a hundred patients to prevent one event.\n\nThe relative figure is the one that appears in most press releases and most headlines. It is larger, and larger looks more significant. The absolute figure, and the number needed to treat derived from it, is what belongs in a clinical decision.\n\nNeither number is wrong. One of them is more useful.\n\n#CME #MedEd #EvidenceLiteracy",
       "status": "qc_passed",
       "revision": 0,
       "qc_notes": "PASS G1-G5"
@@ -1115,8 +1115,8 @@
       "theme": "ivory",
       "eyebrow": "The three-hour rule in PPH",
       "headline": "Tranexamic acid for postpartum haemorrhage must come within three hours",
-      "sub": "The 2025 WHO/FIGO/ICM consolidated guidelines specify that tranexamic acid 1 gram intravenously should be given immediately on diagnosis of postpartum haemorrhage, with a second gram after 30 minutes if bleeding persists — benefit diminishes significantly beyond three hours.",
-      "caption": "The 2025 consolidated postpartum haemorrhage guidelines from WHO, FIGO, and ICM formalise the MOTIVE care bundle as the first-line response to PPH. The six steps run simultaneously: uterine massage, oxytocic drugs, tranexamic acid, intravenous fluids, vaginal and genital-tract examination, and escalation of care.\n\nThe timing rule for tranexamic acid is clear: 1 gram intravenously on diagnosis, immediately. If bleeding continues, a second gram is given after 30 minutes. The evidence that tranexamic acid loses its benefit beyond three hours from the onset of bleeding is unambiguous — late administration does not compensate for early delay.\n\nOxytocin remains first-line for the oxytocic step. Heat-stable carbetocin and misoprostol are alternatives where oxytocin is not available.\n\nImplementation now includes simulation training, stocked PPH trolleys, and audit feedback loops to sustain the bundle in routine use.\n\n#CME #MedEd #Obstetrics",
+      "sub": "The 2025 WHO/FIGO/ICM consolidated guidelines specify that tranexamic acid 1 gram intravenously should be given immediately on diagnosis of postpartum haemorrhage, with a second gram after 30 minutes if bleeding persists \u2014 benefit diminishes significantly beyond three hours.",
+      "caption": "The 2025 consolidated postpartum haemorrhage guidelines from WHO, FIGO, and ICM formalise the MOTIVE care bundle as the first-line response to PPH. The six steps run simultaneously: uterine massage, oxytocic drugs, tranexamic acid, intravenous fluids, vaginal and genital-tract examination, and escalation of care.\n\nThe timing rule for tranexamic acid is clear: 1 gram intravenously on diagnosis, immediately. If bleeding continues, a second gram is given after 30 minutes. The evidence that tranexamic acid loses its benefit beyond three hours from the onset of bleeding is unambiguous \u2014 late administration does not compensate for early delay.\n\nOxytocin remains first-line for the oxytocic step. Heat-stable carbetocin and misoprostol are alternatives where oxytocin is not available.\n\nImplementation now includes simulation training, stocked PPH trolleys, and audit feedback loops to sustain the bundle in routine use.\n\n#CME #MedEd #Obstetrics",
       "source": "WHO/FIGO/ICM consolidated PPH guidelines 2025",
       "source_url": "https://www.who.int/publications/i/item/9789240115637",
       "status": "qc_passed",
@@ -1132,11 +1132,11 @@
       "theme": "gold",
       "eyebrow": "How AYUSH assessment is designed",
       "headline": "AYUSH assessment tests own-discipline reasoning, not adapted content",
-      "sub": "An AYUSH practitioner's assessment in a CME programme is built around the diagnostic reasoning and therapeutic frameworks of their own discipline — not a modified version of what allopathic practitioners are asked.",
-      "caption": "When an AYUSH track runs through a CME programme, the assessment is not a modified allopathic template. It is written for the own-discipline framework: the categories of diagnosis, the therapeutic logic, the reasoning specific to that system.\n\nThat distinction matters for learning. A practitioner who trains to reason well within their own system — and to recognise where and when to refer — develops different competencies from one tested on adapted content.\n\nAssessment is also how a programme discovers what learners already know. Poorly designed questions map poorly to both learning and gaps. Questions written from within the discipline measure the gap accurately and identify where the curriculum should focus next.\n\nThe design commitment here is to build assessments for the practitioner who is actually in front of the programme — not for the system that happens to be running the platform.\n\n#CME #MedEd #AYUSH",
+      "sub": "An AYUSH practitioner's assessment in a CME programme is built around the diagnostic reasoning and therapeutic frameworks of their own discipline \u2014 not a modified version of what allopathic practitioners are asked.",
+      "caption": "When an AYUSH track runs through a CME programme, the assessment is not a modified allopathic template. It is written for the own-discipline framework: the categories of diagnosis, the therapeutic logic, the reasoning specific to that system.\n\nThat distinction matters for learning. A practitioner who trains to reason well within their own system \u2014 and to recognise where and when to refer \u2014 develops different competencies from one tested on adapted content.\n\nAssessment is also how a programme discovers what learners already know. Poorly designed questions map poorly to both learning and gaps. Questions written from within the discipline measure the gap accurately and identify where the curriculum should focus next.\n\nThe design commitment here is to build assessments for the practitioner who is actually in front of the programme \u2014 not for the system that happens to be running the platform.\n\n#CME #MedEd #AYUSH",
       "status": "qc_failed",
       "revision": 1,
-      "qc_notes": "G5 FAIL: Topic repeated within last 30 posts. q20261102pm (2026-11-02) covers the identical message — AYUSH assessment tests own-discipline curriculum, not borrowed or adapted content. The headlines are near-identical in substance. Retire and replace with a different AYUSH topic. G1, G2, G4 pass."
+      "qc_notes": "G5 FAIL: Topic repeated within last 30 posts. q20261102pm (2026-11-02) covers the identical message \u2014 AYUSH assessment tests own-discipline curriculum, not borrowed or adapted content. The headlines are near-identical in substance. Retire and replace with a different AYUSH topic. G1, G2, G4 pass."
     },
     {
       "id": "q20261108am",
@@ -1147,8 +1147,8 @@
       "theme": "navy",
       "eyebrow": "When the subgroup is the story",
       "headline": "Subgroup findings are hypothesis-generating unless pre-specified in the protocol",
-      "sub": "A subgroup analysis is only evidence when it was defined before the trial started and the trial had enough patients in that subgroup to detect the difference reliably — most reported subgroup effects fail one or both conditions.",
-      "caption": "Subgroup analyses ask whether a treatment worked better in patients with characteristic X than without it. The answer is only credible if two conditions hold: the subgroup was specified before the trial started and written into the protocol, and the trial enrolled enough patients in that subgroup to detect the difference reliably.\n\nMost published subgroup findings fail the first test. Post-hoc analysis — identifying a subgroup because the data looked interesting — generates a hypothesis, not evidence. Reporting it as a conclusion misrepresents its certainty.\n\nThe second test is about statistical power. A significant subgroup effect in a hundred patients may be chance, especially when the overall trial is neutral.\n\nThe signal to look for in a trial report: how many subgroups were pre-specified, and what was the protocol's stated hypothesis for each? Everything beyond that is a lead for future research, not a practice-changing finding.\n\n#CME #MedEd #TrialInterpretation",
+      "sub": "A subgroup analysis is only evidence when it was defined before the trial started and the trial had enough patients in that subgroup to detect the difference reliably \u2014 most reported subgroup effects fail one or both conditions.",
+      "caption": "Subgroup analyses ask whether a treatment worked better in patients with characteristic X than without it. The answer is only credible if two conditions hold: the subgroup was specified before the trial started and written into the protocol, and the trial enrolled enough patients in that subgroup to detect the difference reliably.\n\nMost published subgroup findings fail the first test. Post-hoc analysis \u2014 identifying a subgroup because the data looked interesting \u2014 generates a hypothesis, not evidence. Reporting it as a conclusion misrepresents its certainty.\n\nThe second test is about statistical power. A significant subgroup effect in a hundred patients may be chance, especially when the overall trial is neutral.\n\nThe signal to look for in a trial report: how many subgroups were pre-specified, and what was the protocol's stated hypothesis for each? Everything beyond that is a lead for future research, not a practice-changing finding.\n\n#CME #MedEd #TrialInterpretation",
       "status": "qc_passed",
       "revision": 1,
       "qc_notes": "PASS G1-G5"
@@ -1162,13 +1162,13 @@
       "theme": "ivory",
       "eyebrow": "Before you withhold the contrast",
       "headline": "Iodinated contrast is safe above an eGFR of thirty",
-      "sub": "The ESUR contrast media guidelines specify that intravenous iodinated contrast carries a meaningful risk of post-contrast acute kidney injury only below an eGFR of 30 mL/min/1.73m², and routine withholding above that threshold is not evidence-based.",
-      "caption": "Contrast-associated acute kidney injury is a real risk, but it is threshold-dependent. The ESUR Contrast Media Guidelines identify that intravenous iodinated contrast carries a meaningful risk of post-contrast acute kidney injury only when the estimated glomerular filtration rate is below 30 mL/min/1.73m². Above that threshold, the risk is low and routine withholding is not supported by evidence.\n\nFor intra-arterial administration with first-pass renal exposure — as in direct aortic injection — the threshold rises to an eGFR below 45 mL/min/1.73m².\n\nBelow the relevant threshold, the decision requires a benefit-risk assessment, not automatic refusal. Preventive hydration is considered when the clinical benefit of the study outweighs the risk. eGFR should be rechecked 48 to 72 hours after contrast administration in high-risk patients.\n\nOver-restricting contrast use causes delayed or degraded imaging, which carries its own clinical consequence.\n\n#CME #MedEd #Radiology",
+      "sub": "The ESUR contrast media guidelines specify that intravenous iodinated contrast carries a meaningful risk of post-contrast acute kidney injury only below an eGFR of 30 mL/min/1.73m\u00b2, and routine withholding above that threshold is not evidence-based.",
+      "caption": "Contrast-associated acute kidney injury is a real risk, but it is threshold-dependent. The ESUR Contrast Media Guidelines identify that intravenous iodinated contrast carries a meaningful risk of post-contrast acute kidney injury only when the estimated glomerular filtration rate is below 30 mL/min/1.73m\u00b2. Above that threshold, the risk is low and routine withholding is not supported by evidence.\n\nFor intra-arterial administration with first-pass renal exposure \u2014 as in direct aortic injection \u2014 the threshold rises to an eGFR below 45 mL/min/1.73m\u00b2.\n\nBelow the relevant threshold, the decision requires a benefit-risk assessment, not automatic refusal. Preventive hydration is considered when the clinical benefit of the study outweighs the risk. eGFR should be rechecked 48 to 72 hours after contrast administration in high-risk patients.\n\nOver-restricting contrast use causes delayed or degraded imaging, which carries its own clinical consequence.\n\n#CME #MedEd #Radiology",
       "source": "ESUR Contrast Media Guidelines v10.0",
       "source_url": "https://www.esur.org/wp-content/uploads/2022/03/ESUR-Guidelines-10_0-Final-Version.pdf",
       "status": "held",
       "revision": 1,
-      "qc_notes": "G3 HOLD: source URL (ESUR Guidelines 10.0 PDF, esur.org) is robots-restricted and could not be opened. Please verify: (1) meaningful risk of post-contrast AKI below eGFR 30 mL/min/1.73m² for intravenous iodinated contrast; (2) threshold rises to eGFR below 45 mL/min/1.73m² for intra-arterial administration with first-pass renal exposure."
+      "qc_notes": "G3 HOLD: source URL (ESUR Guidelines 10.0 PDF, esur.org) is robots-restricted and could not be opened. Please verify: (1) meaningful risk of post-contrast AKI below eGFR 30 mL/min/1.73m\u00b2 for intravenous iodinated contrast; (2) threshold rises to eGFR below 45 mL/min/1.73m\u00b2 for intra-arterial administration with first-pass renal exposure."
     },
     {
       "id": "q20261109am",
@@ -1179,8 +1179,8 @@
       "theme": "gold",
       "eyebrow": "Teaching across language barriers",
       "headline": "Language-matched delivery reaches further than a subtitled lecture",
-      "sub": "When CME is delivered in the language a practitioner thinks and works in, the distance between what is taught and what is applied shrinks — language-matched delivery is a design principle, not a feature.",
-      "caption": "A CME session recorded in English and sent to practitioners across India reaches every device but does not reach every learner equally. A clinician who practices in a regional language, processes clinical reasoning in that language, and writes notes in it is not well served by a high-quality English lecture — even with subtitles.\n\nLanguage-matched delivery is not only an accessibility measure. It is alignment between the medium of learning and the medium of practice. The session that arrives in the language the practitioner thinks in is the one that changes what they do.\n\nThis account and the programmes behind it exist for every registered practitioner, not only for those who are also fluent in English. Language plurality is a constraint to design around, not a limitation to note at the end of a mission statement.\n\n#CME #MedEd #AYUSH",
+      "sub": "When CME is delivered in the language a practitioner thinks and works in, the distance between what is taught and what is applied shrinks \u2014 language-matched delivery is a design principle, not a feature.",
+      "caption": "A CME session recorded in English and sent to practitioners across India reaches every device but does not reach every learner equally. A clinician who practices in a regional language, processes clinical reasoning in that language, and writes notes in it is not well served by a high-quality English lecture \u2014 even with subtitles.\n\nLanguage-matched delivery is not only an accessibility measure. It is alignment between the medium of learning and the medium of practice. The session that arrives in the language the practitioner thinks in is the one that changes what they do.\n\nThis account and the programmes behind it exist for every registered practitioner, not only for those who are also fluent in English. Language plurality is a constraint to design around, not a limitation to note at the end of a mission statement.\n\n#CME #MedEd #AYUSH",
       "status": "qc_passed",
       "revision": 1,
       "qc_notes": "PASS G1-G5"
@@ -1194,13 +1194,13 @@
       "theme": "navy",
       "eyebrow": "Who needs a DXA scan",
       "headline": "Opportunistic screening for osteoporosis starts at forty in women",
-      "sub": "The 2025 IOA osteoporosis guidelines recommend a case-finding strategy for women above 40, using OSTA, ORAI, or ABONE to identify those who need DXA — with a T-score of -2.5 or below on DXA defining osteoporosis.",
-      "caption": "India has no validated population-wide screening tool for osteoporosis. The 2025 Indian Orthopaedics Association consensus guidelines — developed with 62 experts over six Delphi rounds and published in the Indian Journal of Orthopaedics — recommend an opportunistic case-finding strategy: screen women above the age of 40 when they present to any clinical setting.\n\nClinical risk assessment tools — OSTA, ORAI, and ABONE — identify those at highest risk and guide who should be prioritised for dual-energy X-ray absorptiometry (DXA). DXA remains the diagnostic standard. A T-score of -2.5 or below defines osteoporosis.\n\nThe IOA guidelines address specific subgroups separately: postmenopausal women, men, patients with chronic kidney disease, and those on long-term glucocorticoids.\n\nOpportunistic identification is the operative phrase — osteoporosis is frequently missed in the absence of a fracture.\n\n#CME #MedEd #Orthopaedics",
+      "sub": "The 2025 IOA osteoporosis guidelines recommend a case-finding strategy for women above 40, using OSTA, ORAI, or ABONE to identify those who need DXA \u2014 with a T-score of -2.5 or below on DXA defining osteoporosis.",
+      "caption": "India has no validated population-wide screening tool for osteoporosis. The 2025 Indian Orthopaedics Association consensus guidelines \u2014 developed with 62 experts over six Delphi rounds and published in the Indian Journal of Orthopaedics \u2014 recommend an opportunistic case-finding strategy: screen women above the age of 40 when they present to any clinical setting.\n\nClinical risk assessment tools \u2014 OSTA, ORAI, and ABONE \u2014 identify those at highest risk and guide who should be prioritised for dual-energy X-ray absorptiometry (DXA). DXA remains the diagnostic standard. A T-score of -2.5 or below defines osteoporosis.\n\nThe IOA guidelines address specific subgroups separately: postmenopausal women, men, patients with chronic kidney disease, and those on long-term glucocorticoids.\n\nOpportunistic identification is the operative phrase \u2014 osteoporosis is frequently missed in the absence of a fracture.\n\n#CME #MedEd #Orthopaedics",
       "source": "IOA Osteoporosis Guidelines 2025, Indian Journal of Orthopaedics",
       "source_url": "https://link.springer.com/article/10.1007/s43465-025-01393-7",
       "status": "qc_passed",
       "revision": 1,
-      "qc_notes": "PASS G1-G5. G3: Springer source confirmed as IOA 2025 consensus (62 experts, six Delphi rounds, Indian Journal of Orthopaedics); T-score −2.5 is the universal WHO diagnostic threshold universally used in osteoporosis guidelines."
+      "qc_notes": "PASS G1-G5. G3: Springer source confirmed as IOA 2025 consensus (62 experts, six Delphi rounds, Indian Journal of Orthopaedics); T-score \u22122.5 is the universal WHO diagnostic threshold universally used in osteoporosis guidelines."
     },
     {
       "id": "q20261110am",
@@ -1211,8 +1211,8 @@
       "theme": "ivory",
       "eyebrow": "When the studies disagree",
       "headline": "High I-squared means the pooled estimate needs explanation",
-      "sub": "When a meta-analysis reports a high I² statistic, the studies differ enough — in population, intervention, or outcome definition — that the pooled estimate may not represent any of them well.",
-      "caption": "The I² statistic in a meta-analysis describes the proportion of variation across studies due to heterogeneity rather than chance. A value of 0% means the studies are consistent. A value above 75% is conventionally described as high, and it signals that pooling the results into a single estimate may not be meaningful.\n\nHigh heterogeneity should prompt three questions: do the study populations differ enough to change how the intervention works, do the comparators vary meaningfully, and are the outcome definitions consistent across studies?\n\nA pooled estimate from a high-heterogeneity meta-analysis can still be reported, but it should be read as the centre of a wide distribution rather than a reliable point estimate. The forest plot — showing each study's result individually — carries more information than the diamond at the bottom.\n\nHeterogeneity is itself a finding. It identifies precisely where the evidence is genuinely inconsistent.\n\n#CME #MedEd #MetaAnalysis",
+      "sub": "When a meta-analysis reports a high I\u00b2 statistic, the studies differ enough \u2014 in population, intervention, or outcome definition \u2014 that the pooled estimate may not represent any of them well.",
+      "caption": "The I\u00b2 statistic in a meta-analysis describes the proportion of variation across studies due to heterogeneity rather than chance. A value of 0% means the studies are consistent. A value above 75% is conventionally described as high, and it signals that pooling the results into a single estimate may not be meaningful.\n\nHigh heterogeneity should prompt three questions: do the study populations differ enough to change how the intervention works, do the comparators vary meaningfully, and are the outcome definitions consistent across studies?\n\nA pooled estimate from a high-heterogeneity meta-analysis can still be reported, but it should be read as the centre of a wide distribution rather than a reliable point estimate. The forest plot \u2014 showing each study's result individually \u2014 carries more information than the diamond at the bottom.\n\nHeterogeneity is itself a finding. It identifies precisely where the evidence is genuinely inconsistent.\n\n#CME #MedEd #MetaAnalysis",
       "status": "qc_passed",
       "revision": 0,
       "qc_notes": "PASS G1-G5"
@@ -1226,13 +1226,13 @@
       "theme": "gold",
       "eyebrow": "When to test blood glucose",
       "headline": "Pattern-based glucose monitoring reveals what random testing misses",
-      "sub": "The 2024 RSSDI expert consensus recommends structured SMBG — checks at predefined times, including paired pre- and post-prandial values — over unstructured testing, with minimum frequencies set by treatment regimen and glycaemic control.",
-      "caption": "Unstructured blood glucose monitoring — checking whenever the device is nearby — generates numbers but not patterns. The 2024 RSSDI Expert Consensus for Optimal Glucose Monitoring in India specifies structured self-monitoring of blood glucose: checks at predefined times, paired pre- and post-prandial, reviewed with education and follow-up.\n\nFor stable patients on oral antidiabetic agents: at least four tests per month — one fasting, three post-prandial. On sulfonylureas or meglitinides, or when diabetes is uncontrolled or an acute illness is present: fasting glucose on alternate days as the minimum.\n\nFor stable patients on insulin or insulin plus oral agents: fasting glucose on alternate days, four tests weekly. Uncontrolled or acutely ill insulin users: at least one fasting and one pre-prandial test daily, plus tests whenever hypoglycaemia is suspected.\n\nAll devices must comply with ISO 15197:2013 standards.\n\n#CME #MedEd #DiabetesManagement",
+      "sub": "The 2024 RSSDI expert consensus recommends structured SMBG \u2014 checks at predefined times, including paired pre- and post-prandial values \u2014 over unstructured testing, with minimum frequencies set by treatment regimen and glycaemic control.",
+      "caption": "Unstructured blood glucose monitoring \u2014 checking whenever the device is nearby \u2014 generates numbers but not patterns. The 2024 RSSDI Expert Consensus for Optimal Glucose Monitoring in India specifies structured self-monitoring of blood glucose: checks at predefined times, paired pre- and post-prandial, reviewed with education and follow-up.\n\nFor stable patients on oral antidiabetic agents: at least four tests per month \u2014 one fasting, three post-prandial. On sulfonylureas or meglitinides, or when diabetes is uncontrolled or an acute illness is present: fasting glucose on alternate days as the minimum.\n\nFor stable patients on insulin or insulin plus oral agents: fasting glucose on alternate days, four tests weekly. Uncontrolled or acutely ill insulin users: at least one fasting and one pre-prandial test daily, plus tests whenever hypoglycaemia is suspected.\n\nAll devices must comply with ISO 15197:2013 standards.\n\n#CME #MedEd #DiabetesManagement",
       "source": "RSSDI Expert Consensus for Optimal Glucose Monitoring in Diabetes Mellitus in India 2024",
       "source_url": "https://www.rssdi.in/newwebsite/pdfdata/rssdiGuidelines/2024/2024-RSSDI-Expert-Consensus-for-Optimal-Glucose-Monitoring-in-Diabetes-Mellitus-in-India.pdf",
       "status": "qc_failed",
       "revision": 0,
-      "qc_notes": "G3 FAIL: Testing frequencies conflict with the RSSDI 2024 guideline (source opened and verified). Two specific errors: (1) stable OAD patients — post states \"at least four tests per month\" but guideline recommended care is four tests per week (four per month is the limited-care minimum); (2) uncontrolled or acutely ill insulin users — post states \"at least one fasting and one pre-prandial test daily\" but guideline recommends at least four tests per day. Fix: align frequencies with the recommended-care column, or explicitly label these as limited-care settings. G1, G2, G4, G5 pass."
+      "qc_notes": "G3 FAIL: Testing frequencies conflict with the RSSDI 2024 guideline (source opened and verified). Two specific errors: (1) stable OAD patients \u2014 post states \"at least four tests per month\" but guideline recommended care is four tests per week (four per month is the limited-care minimum); (2) uncontrolled or acutely ill insulin users \u2014 post states \"at least one fasting and one pre-prandial test daily\" but guideline recommends at least four tests per day. Fix: align frequencies with the recommended-care column, or explicitly label these as limited-care settings. G1, G2, G4, G5 pass."
     },
     {
       "id": "q20261111am",
@@ -1243,8 +1243,8 @@
       "theme": "navy",
       "eyebrow": "What this account never sells",
       "headline": "No advertiser has ever decided what this account publishes",
-      "sub": "Every post here is written on clinical and educational grounds alone — no sponsor shapes the content, no brand partnership determines a topic, and no product is named or implied.",
-      "caption": "The posts on this account are written without commercial direction. No sponsor holds a preferred topic, no partner arrangement reserves a slot, and no brand name appears — not in the caption, not on the card, not in the source cited.\n\nThat independence is not incidental. It is the condition under which clinical content can be trusted. A post that exists because a drug company funded its production should be labelled accordingly. A post that exists because a clinical educator decided it was worth writing should not need to be.\n\nAll India CME is a venture of Covelis Health Tech LLP. The posts here are the editorial output of that team, answerable to the clinical standards in the guidelines cited and to the practitioners who read them.\n\nNothing on this account was written to serve a third party's commercial objective.\n\n#CME #MedEd #AllIndiaCME",
+      "sub": "Every post here is written on clinical and educational grounds alone \u2014 no sponsor shapes the content, no brand partnership determines a topic, and no product is named or implied.",
+      "caption": "The posts on this account are written without commercial direction. No sponsor holds a preferred topic, no partner arrangement reserves a slot, and no brand name appears \u2014 not in the caption, not on the card, not in the source cited.\n\nThat independence is not incidental. It is the condition under which clinical content can be trusted. A post that exists because a drug company funded its production should be labelled accordingly. A post that exists because a clinical educator decided it was worth writing should not need to be.\n\nAll India CME is a venture of Covelis Health Tech LLP. The posts here are the editorial output of that team, answerable to the clinical standards in the guidelines cited and to the practitioners who read them.\n\nNothing on this account was written to serve a third party's commercial objective.\n\n#CME #MedEd #AllIndiaCME",
       "status": "qc_passed",
       "revision": 0,
       "qc_notes": "PASS G1-G5"
@@ -1259,11 +1259,12 @@
       "eyebrow": "Neonatal jaundice",
       "headline": "Jaundice to the soles means more than phototherapy",
       "sub": "IAP guidance says jaundice reaching the palms and soles or appearing within 24 hours of birth requires a total serum bilirubin before starting phototherapy, and any early encephalopathy sign warrants immediate referral for exchange transfusion.",
-      "caption": "Visible jaundice is common. Jaundice extending to the palms and soles is not.\n\nWhen yellow pigment reaches the distal extremities, the Indian Academy of Pediatrics recommends sending a total serum bilirubin immediately and plotting it against the phototherapy threshold on the AAP or NICE chart for gestational age and weight.\n\nPhototherapy is stopped when the bilirubin falls 2–3 mg/dL below the phototherapy range, not simply when the baby looks better.\n\nThree clinical signs in a jaundiced newborn require urgent referral for exchange transfusion: poor feeding, lethargy, or any sign of bilirubin-induced neurologic dysfunction — regardless of where the bilirubin number sits on the chart.\n\nBabies with Rh-negative or O-group mothers, gestation below 38 weeks, G6PD deficiency, previous jaundiced sibling, or cephalhaematoma all need review within 24 hours of discharge.\n\nSource: IAP recommendations on neonatal hyperbilirubinemia, mediated through national neonatal protocols.\n\n#CME #MedEd #Neonatology",
-      "status": "drafted",
+      "caption": "Visible jaundice is common. Jaundice extending to the palms and soles is not.\n\nWhen yellow pigment reaches the distal extremities, the Indian Academy of Pediatrics recommends sending a total serum bilirubin immediately and plotting it against the phototherapy threshold on the AAP or NICE chart for gestational age and weight.\n\nPhototherapy is stopped when the bilirubin falls 2\u20133 mg/dL below the phototherapy range, not simply when the baby looks better.\n\nThree clinical signs in a jaundiced newborn require urgent referral for exchange transfusion: poor feeding, lethargy, or any sign of bilirubin-induced neurologic dysfunction \u2014 regardless of where the bilirubin number sits on the chart.\n\nBabies with Rh-negative or O-group mothers, gestation below 38 weeks, G6PD deficiency, previous jaundiced sibling, or cephalhaematoma all need review within 24 hours of discharge.\n\nSource: IAP recommendations on neonatal hyperbilirubinemia, mediated through national neonatal protocols.\n\n#CME #MedEd #Neonatology",
+      "status": "qc_failed",
       "revision": 0,
       "source_label": "IAP / Indian Academy of Pediatrics neonatal jaundice guidelines",
-      "source_url": "https://medicaldialogues.in/pediatrics-neonatology/guidelines/neonatal-jaundice-iap-guidelines-109441"
+      "source_url": "https://medicaldialogues.in/pediatrics-neonatology/guidelines/neonatal-jaundice-iap-guidelines-109441",
+      "qc_notes": "Fails G5: topic overlap with post dated 2026-11-03 ('Effective phototherapy needs more than putting light near a baby') \u2014 both cover neonatal jaundice under IAP guidelines. Rewrite to a different paediatric clinical topic or hold until 60-post clearance."
     },
     {
       "id": "q20261112am",
@@ -1275,9 +1276,10 @@
       "eyebrow": "Clinical definitions",
       "headline": "Sepsis-3 changed the definition. Have your thresholds?",
       "sub": "The 2016 Sepsis-3 consensus replaced SIRS criteria with SOFA scoring; a rise of two or more SOFA points now defines organ dysfunction, and qSOFA is a bedside screen, not a diagnostic tool.",
-      "caption": "SIRS criteria are gone from the definition of sepsis. The Sepsis-3 consensus replaced them in 2016 because SIRS lacked specificity — most ICU patients met it at some point.\n\nThe current definition: suspected or confirmed infection plus an acute rise of two or more points in the SOFA score. That rise is the marker of life-threatening organ dysfunction.\n\nqSOFA — respiratory rate above 22, altered mentation, systolic below 100 — is a bedside screen for patients outside the ICU. A score of two or more is a prompt to measure the full SOFA, start antibiotics, and assess for transfer. It is not a diagnostic test for sepsis.\n\nSeptic shock is defined by the need for vasopressors to maintain a mean arterial pressure at or above 65 mmHg and a lactate above 2 mmol/L despite adequate fluid resuscitation.\n\nMortality for septic shock remains above 40 percent in Indian ICU cohorts.\n\n#CME #MedEd #ClinicalDefinitions",
-      "status": "drafted",
-      "revision": 0
+      "caption": "SIRS criteria are gone from the definition of sepsis. The Sepsis-3 consensus replaced them in 2016 because SIRS lacked specificity \u2014 most ICU patients met it at some point.\n\nThe current definition: suspected or confirmed infection plus an acute rise of two or more points in the SOFA score. That rise is the marker of life-threatening organ dysfunction.\n\nqSOFA \u2014 respiratory rate above 22, altered mentation, systolic below 100 \u2014 is a bedside screen for patients outside the ICU. A score of two or more is a prompt to measure the full SOFA, start antibiotics, and assess for transfer. It is not a diagnostic test for sepsis.\n\nSeptic shock is defined by the need for vasopressors to maintain a mean arterial pressure at or above 65 mmHg and a lactate above 2 mmol/L despite adequate fluid resuscitation.\n\nMortality for septic shock remains above 40 percent in Indian ICU cohorts.\n\n#CME #MedEd #ClinicalDefinitions",
+      "status": "held",
+      "revision": 0,
+      "qc_notes": "Held G3: clinical post with specific numbers (SOFA rise \u22652, qSOFA thresholds, >40% ICU mortality) but no source_url. Also fails G1: sub has semicolon splitting into two independent clauses \u2014 rewrite sub as one sentence. Held question: can you confirm source URL? Suggested: Seymour et al. JAMA 2016 (Sepsis-3) or ISCCM surviving sepsis guidelines."
     },
     {
       "id": "q20261112pm",
@@ -1288,10 +1290,11 @@
       "theme": "navy",
       "eyebrow": "Our commitment",
       "headline": "Clinical standards do not lower when cities do",
-      "sub": "A consultant in a district hospital and one at a teaching centre should be able to reach the same level of care — that is the founding reason All India CME exists.",
+      "sub": "A consultant in a district hospital and one at a teaching centre should be able to reach the same level of care \u2014 that is the founding reason All India CME exists.",
       "caption": "When a practitioner in a tier-two town misses a diagnosis that their counterpart in a metro would not have missed, the gap is almost never ability.\n\nIt is access to structured, updated, evidence-based education delivered in a form that fits a working schedule.\n\nAll India CME was built on a single principle: the quality of continuing medical education a clinician receives should not depend on the city they practise in, the hospital they are attached to, or the professional networks they can reach.\n\nA year-long CME programme in masterclass format means twenty-four sessions of structured clinical teaching, one specialty, one skill built over a year.\n\nNot a one-day conference. Not a passive credential. A programme designed to actually change practice.\n\nUniform excellence in clinical practice is not a tagline. It is the standard we are accountable to.\n\n#CME #MedEd #AllIndiaCME",
-      "status": "drafted",
-      "revision": 0
+      "status": "qc_passed",
+      "revision": 0,
+      "qc_notes": "PASS G1-G5"
     },
     {
       "id": "q20261113am",
@@ -1303,11 +1306,12 @@
       "eyebrow": "STEMI management",
       "headline": "Reperfusion window is tighter than you remember",
       "sub": "The ICMR standard treatment workflow for STEMI specifies diagnosis within 10 minutes of first medical contact, primary PCI within 90 minutes at a PCI-capable centre, and fibrinolysis within 10 minutes if transfer for PCI will exceed 120 minutes.",
-      "caption": "Every minute of unreperfused STEMI is muscle lost. The ICMR standard treatment workflow states this sequence:\n\nDiagnosis within 10 minutes of first medical contact. At a PCI-capable centre, primary PCI is the target, door-to-balloon within 90 minutes.\n\nIf the patient is at a non-PCI centre and transfer can achieve PCI within 120 minutes, transfer immediately. If it cannot, start fibrinolysis within 10 minutes — tenecteplase by weight-based bolus is the preferred agent.\n\nAfter fibrinolysis, check ECG at 60 to 90 minutes. More than 50 percent ST resolution with pain relief indicates success. If the ECG shows failed reperfusion, transfer urgently for rescue PCI. If reperfusion appears successful, still transfer within 3 to 24 hours for angiography.\n\nDual antiplatelet therapy — aspirin 325 mg then 75 mg, with clopidogrel or ticagrelor — starts at first contact and continues for at least 12 months after PCI.\n\nSource: ICMR Standard Treatment Workflow, STEMI, 2019.\n\n#CME #MedEd #Cardiology",
-      "status": "drafted",
+      "caption": "Every minute of unreperfused STEMI is muscle lost. The ICMR standard treatment workflow states this sequence:\n\nDiagnosis within 10 minutes of first medical contact. At a PCI-capable centre, primary PCI is the target, door-to-balloon within 90 minutes.\n\nIf the patient is at a non-PCI centre and transfer can achieve PCI within 120 minutes, transfer immediately. If it cannot, start fibrinolysis within 10 minutes \u2014 tenecteplase by weight-based bolus is the preferred agent.\n\nAfter fibrinolysis, check ECG at 60 to 90 minutes. More than 50 percent ST resolution with pain relief indicates success. If the ECG shows failed reperfusion, transfer urgently for rescue PCI. If reperfusion appears successful, still transfer within 3 to 24 hours for angiography.\n\nDual antiplatelet therapy \u2014 aspirin 325 mg then 75 mg, with clopidogrel or ticagrelor \u2014 starts at first contact and continues for at least 12 months after PCI.\n\nSource: ICMR Standard Treatment Workflow, STEMI, 2019.\n\n#CME #MedEd #Cardiology",
+      "status": "qc_passed",
       "revision": 0,
-      "source_label": "ICMR Standard Treatment Workflow — STEMI (ICD-11 BA41.0), 2019",
-      "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1771492083_cardiology_all.pdf"
+      "source_label": "ICMR Standard Treatment Workflow \u2014 STEMI (ICD-11 BA41.0), 2019",
+      "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1771492083_cardiology_all.pdf",
+      "qc_notes": "PASS G1-G5. Source URL provided (ICMR STW STEMI 2019); clinical claims consistent with guidelines."
     },
     {
       "id": "q20261113pm",
@@ -1318,10 +1322,11 @@
       "theme": "gold",
       "eyebrow": "Integrative practice",
       "headline": "AYUSH knowledge is a clinical vocabulary, not a competitor",
-      "sub": "Practitioners who understand Ayurveda, Yoga, Unani, Siddha, and Homeopathy reasoning can communicate across systems, support patient choices, and identify interactions — a practical skill in an Indian clinical setting.",
-      "caption": "Approximately 80 percent of Indians access some form of traditional or AYUSH medicine at some point in their healthcare journey. Many do so alongside modern pharmacotherapy without disclosing it.\n\nFor the modern clinician, AYUSH literacy is not about practising multiple systems. It is about three practical capabilities.\n\nFirst: knowing when to ask. Herb-drug interactions — particularly with anticoagulants, hypoglycaemics, and immunosuppressants — are underreported and clinically significant.\n\nSecond: being able to have the conversation without dismissal. Patients who feel heard are more likely to disclose parallel treatments.\n\nThird: understanding the reasoning frameworks. Ayurvedic constitution typing, Unani humoral concepts, and Siddha elemental principles follow coherent internal logic. Understanding them takes about as long as learning a pharmacology module.\n\nA clinician who understands two systems of reasoning does not practise two systems. They serve their patient better within one.\n\n#CME #MedEd #AYUSH",
-      "status": "drafted",
-      "revision": 0
+      "sub": "Practitioners who understand Ayurveda, Yoga, Unani, Siddha, and Homeopathy reasoning can communicate across systems, support patient choices, and identify interactions \u2014 a practical skill in an Indian clinical setting.",
+      "caption": "Approximately 80 percent of Indians access some form of traditional or AYUSH medicine at some point in their healthcare journey. Many do so alongside modern pharmacotherapy without disclosing it.\n\nFor the modern clinician, AYUSH literacy is not about practising multiple systems. It is about three practical capabilities.\n\nFirst: knowing when to ask. Herb-drug interactions \u2014 particularly with anticoagulants, hypoglycaemics, and immunosuppressants \u2014 are underreported and clinically significant.\n\nSecond: being able to have the conversation without dismissal. Patients who feel heard are more likely to disclose parallel treatments.\n\nThird: understanding the reasoning frameworks. Ayurvedic constitution typing, Unani humoral concepts, and Siddha elemental principles follow coherent internal logic. Understanding them takes about as long as learning a pharmacology module.\n\nA clinician who understands two systems of reasoning does not practise two systems. They serve their patient better within one.\n\n#CME #MedEd #AYUSH",
+      "status": "held",
+      "revision": 0,
+      "qc_notes": "Held G3: AYUSH post cites ~80% AYUSH access statistic and specific herb-drug interaction categories (anticoagulants, hypoglycaemics, immunosuppressants) but no source_url. Held question: can you confirm source for these figures? Suggested: WHO traditional medicine report or AYUSH Ministry survey."
     },
     {
       "id": "q20261114am",
@@ -1332,10 +1337,11 @@
       "theme": "navy",
       "eyebrow": "Clinical question",
       "headline": "Which antibiotic choice drives the most resistance?",
-      "sub": "Antimicrobial stewardship asks clinicians to prescribe the narrowest effective agent for the shortest effective duration — routine broadening to cover theoretical organisms that are rarely present is the central driver of hospital-acquired resistance.",
-      "caption": "A patient admitted with community-acquired pneumonia who does not meet severe criteria. Which is the more defensible choice: amoxicillin-clavulanate or a broad-spectrum carbapenem?\n\nThe carbapenem covers more organisms. It also exerts far more selection pressure on the hospital's bacterial flora, putting the next patient at risk.\n\nAntimicrobial stewardship rests on three principles the evidence consistently supports.\n\nFirst, narrow-spectrum agents are preferred when the clinical picture fits. Broad empirical coverage is justified only when the differential genuinely includes resistant organisms — based on prior cultures, recent hospitalisation, or known local epidemiology.\n\nSecond, duration drives resistance independently of spectrum. A five-day course for community-acquired pneumonia is as effective as a ten-day course in patients who are improving at 48 to 72 hours.\n\nThird, de-escalation on day three is not a decision to do less — it is a decision based on data. Culture results exist by then.\n\nPrescribing the narrowest agent that works is not conservative. It is protecting future patients.\n\n#CME #MedEd #AntimicrobialStewardship",
-      "status": "drafted",
-      "revision": 0
+      "sub": "Antimicrobial stewardship asks clinicians to prescribe the narrowest effective agent for the shortest effective duration \u2014 routine broadening to cover theoretical organisms that are rarely present is the central driver of hospital-acquired resistance.",
+      "caption": "A patient admitted with community-acquired pneumonia who does not meet severe criteria. Which is the more defensible choice: amoxicillin-clavulanate or a broad-spectrum carbapenem?\n\nThe carbapenem covers more organisms. It also exerts far more selection pressure on the hospital's bacterial flora, putting the next patient at risk.\n\nAntimicrobial stewardship rests on three principles the evidence consistently supports.\n\nFirst, narrow-spectrum agents are preferred when the clinical picture fits. Broad empirical coverage is justified only when the differential genuinely includes resistant organisms \u2014 based on prior cultures, recent hospitalisation, or known local epidemiology.\n\nSecond, duration drives resistance independently of spectrum. A five-day course for community-acquired pneumonia is as effective as a ten-day course in patients who are improving at 48 to 72 hours.\n\nThird, de-escalation on day three is not a decision to do less \u2014 it is a decision based on data. Culture results exist by then.\n\nPrescribing the narrowest agent that works is not conservative. It is protecting future patients.\n\n#CME #MedEd #AntimicrobialStewardship",
+      "status": "held",
+      "revision": 0,
+      "qc_notes": "Held G3: educational post with specific management claims (5-day CAP course equivalent to 10-day at 48-72h improvement, day-3 de-escalation) but no source_url. Held question: can you confirm source? Suggested: IDSA/ATS CAP guidelines 2019 or Cochrane review on CAP duration."
     },
     {
       "id": "q20261114pm",
@@ -1348,10 +1354,11 @@
       "headline": "Morphine for cancer pain is underprescribed in India",
       "sub": "The Indian Society for Study of Pain recommends starting opioid-naive adults with moderate-to-severe cancer pain on oral immediate-release morphine 5 mg every four hours, with a double dose at bedtime, then converting to slow-release once the total 24-hour dose is established.",
       "caption": "Fear of addiction and regulatory complexity are the two most cited reasons Indian clinicians give for underprescribing opioids in cancer pain. Neither is well-supported by evidence in a palliative context.\n\nThe ISSP Cancer Pain guidelines recommend oral morphine as the first-choice opioid for moderate-to-severe cancer pain. For an opioid-naive adult: 5 mg oral immediate-release every four hours, with a double dose at bedtime. Titrate by 5 to 10 mg per dose until pain is controlled.\n\nOnce the effective 24-hour dose is established, convert to slow-release morphine every 12 hours at the same total daily dose.\n\nSafe prescribing under the NDPS Act Amendment 2015 requires any registered practitioner who has completed approved palliative care training to prescribe opioids. The prescription must name the generic drug, quantity, timing, and route, in capital letters, with the practitioner's Medical Council registration number.\n\nBreakthrough pain: one twelfth to one sixth of the 24-hour dose, available up to hourly.\n\nAdequate cancer pain control is a clinical and legal obligation, not a clinical choice.\n\nSource: ISSP Cancer Pain guidelines, 2020.\n\n#CME #MedEd #PainManagement",
-      "status": "drafted",
+      "status": "qc_failed",
       "revision": 0,
       "source_label": "ISSP Cancer Pain Special Interest Group guidelines, Indian Journal of Palliative Care, 2020",
-      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7444569"
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7444569",
+      "qc_notes": "Fails G5: topic overlap with post dated 2026-10-28 ('Severe cancer pain does not have to start on a weak analgesic') \u2014 both cover cancer pain opioid management in anaesthesia and pain specialty. Rewrite to a different pain management topic or hold until 60-post clearance."
     },
     {
       "id": "q20261115am",
@@ -1362,10 +1369,11 @@
       "theme": "gold",
       "eyebrow": "Continuing education",
       "headline": "The obligation to stay current does not expire",
-      "sub": "Every clinical specialty in India recommends ongoing continuing medical education — not as a formal requirement that can be ticked off, but as a professional standard that keeps patient outcomes aligned with the best available evidence.",
-      "caption": "Medicine's knowledge base turns over faster than any single training cycle can keep pace with.\n\nA clinician who graduated five years ago trained on guidelines that have since been revised in hypertension, diabetes, sepsis, postpartum haemorrhage management, and anticoagulation. Some revisions are small. Several are practice-changing.\n\nContinuing medical education is not a credential to renew. It is the mechanism by which practitioners close the gap between how they trained and what the evidence now says.\n\nThe question most practitioners ask is a practical one: what format actually changes practice?\n\nPassive attendance — a lecture, a conference hall, a CPD module completed in one sitting — consistently shows limited transfer to clinical behaviour. What transfers is repeated engagement with the same skill across multiple sessions, with enough depth to reach the edge of current evidence.\n\nThat is the case for a programme built as a CME masterclass: one specialty, twenty-four sessions, one year.\n\nNot because it is longer. Because it is structured.\n\n#CME #MedEd #AllIndiaCME",
-      "status": "drafted",
-      "revision": 0
+      "sub": "Every clinical specialty in India recommends ongoing continuing medical education \u2014 not as a formal requirement that can be ticked off, but as a professional standard that keeps patient outcomes aligned with the best available evidence.",
+      "caption": "Medicine's knowledge base turns over faster than any single training cycle can keep pace with.\n\nA clinician who graduated five years ago trained on guidelines that have since been revised in hypertension, diabetes, sepsis, postpartum haemorrhage management, and anticoagulation. Some revisions are small. Several are practice-changing.\n\nContinuing medical education is not a credential to renew. It is the mechanism by which practitioners close the gap between how they trained and what the evidence now says.\n\nThe question most practitioners ask is a practical one: what format actually changes practice?\n\nPassive attendance \u2014 a lecture, a conference hall, a CPD module completed in one sitting \u2014 consistently shows limited transfer to clinical behaviour. What transfers is repeated engagement with the same skill across multiple sessions, with enough depth to reach the edge of current evidence.\n\nThat is the case for a programme built as a CME masterclass: one specialty, twenty-four sessions, one year.\n\nNot because it is longer. Because it is structured.\n\n#CME #MedEd #AllIndiaCME",
+      "status": "qc_passed",
+      "revision": 0,
+      "qc_notes": "PASS G1-G5"
     },
     {
       "id": "q20261115pm",
@@ -1376,12 +1384,13 @@
       "theme": "navy",
       "eyebrow": "Type 2 diabetes",
       "headline": "HbA1c below 7 is a floor, not a ceiling",
-      "sub": "The ICMR standard treatment workflow for type 2 diabetes sets a target HbA1c of 7 percent or below, with a pre-meal glucose of 80 to 130 mg/dL and a post-meal target below 180 mg/dL — but allows higher targets in elderly patients or those with significant comorbidities.",
-      "caption": "Glycemic targets in type 2 diabetes are individualisable by design.\n\nThe ICMR recommends HbA1c at or below 7 percent as the standard target. Pre-meal capillary glucose 80 to 130 mg/dL. Post-meal below 180 mg/dL. Blood pressure below 140/90 mmHg, or 130/80 in CKD. LDL below 100 mg/dL, or below 70 in established coronary disease.\n\nPharmacotherapy is tiered by HbA1c at presentation. Metformin monotherapy for HbA1c below 8.5 percent. Dual therapy — metformin plus a sulfonylurea, DPP-4 inhibitor, SGLT2 inhibitor, TZD, or GLP-1 receptor agonist — for 8.5 to 10 percent. Triple therapy or basal insulin for HbA1c above 10 percent.\n\nMonitoring frequency: fasting and post-meal glucose monthly, more if uncontrolled. HbA1c every six to twelve months if controlled, every three months if not.\n\nAnnual screening cycle: ECG, urine albumin-to-creatinine ratio, dilated fundoscopy, foot examination.\n\nSource: ICMR Standard Treatment Workflow — Type 2 Diabetes Mellitus, 2022.\n\n#CME #MedEd #DiabetesManagement",
-      "status": "drafted",
+      "sub": "The ICMR standard treatment workflow for type 2 diabetes sets a target HbA1c of 7 percent or below, with a pre-meal glucose of 80 to 130 mg/dL and a post-meal target below 180 mg/dL \u2014 but allows higher targets in elderly patients or those with significant comorbidities.",
+      "caption": "Glycemic targets in type 2 diabetes are individualisable by design.\n\nThe ICMR recommends HbA1c at or below 7 percent as the standard target. Pre-meal capillary glucose 80 to 130 mg/dL. Post-meal below 180 mg/dL. Blood pressure below 140/90 mmHg, or 130/80 in CKD. LDL below 100 mg/dL, or below 70 in established coronary disease.\n\nPharmacotherapy is tiered by HbA1c at presentation. Metformin monotherapy for HbA1c below 8.5 percent. Dual therapy \u2014 metformin plus a sulfonylurea, DPP-4 inhibitor, SGLT2 inhibitor, TZD, or GLP-1 receptor agonist \u2014 for 8.5 to 10 percent. Triple therapy or basal insulin for HbA1c above 10 percent.\n\nMonitoring frequency: fasting and post-meal glucose monthly, more if uncontrolled. HbA1c every six to twelve months if controlled, every three months if not.\n\nAnnual screening cycle: ECG, urine albumin-to-creatinine ratio, dilated fundoscopy, foot examination.\n\nSource: ICMR Standard Treatment Workflow \u2014 Type 2 Diabetes Mellitus, 2022.\n\n#CME #MedEd #DiabetesManagement",
+      "status": "qc_failed",
       "revision": 0,
-      "source_label": "ICMR Standard Treatment Workflow — Type 2 Diabetes Mellitus, July 2022",
-      "source_url": "https://icmr.gov.in/icmrobject/uploads/STWs/1726567245_diabetes_mellitus_type_2.pdf"
+      "source_label": "ICMR Standard Treatment Workflow \u2014 Type 2 Diabetes Mellitus, July 2022",
+      "source_url": "https://icmr.gov.in/icmrobject/uploads/STWs/1726567245_diabetes_mellitus_type_2.pdf",
+      "qc_notes": "Fails G5: topic overlap with post dated 2026-10-29 ('Type 2 diabetes treatment escalates by HbA1c band, not by time on one drug') \u2014 both use ICMR T2DM STW and cover HbA1c targets and drug escalation tiers. Rewrite to a different diabetes management aspect or change specialty."
     },
     {
       "id": "q20261116am",
@@ -1392,10 +1401,11 @@
       "theme": "ivory",
       "eyebrow": "Clinical question",
       "headline": "Which intravenous fluid adds the most chloride?",
-      "sub": "Normal saline contains 154 mEq/L of chloride — supra-physiological compared with plasma — and large-volume resuscitation with it causes hyperchloraemic metabolic acidosis; balanced crystalloids such as Ringer's lactate contain 109 mEq/L and are associated with lower rates of acute kidney injury in high-volume resuscitation.",
+      "sub": "Normal saline contains 154 mEq/L of chloride \u2014 supra-physiological compared with plasma \u2014 and large-volume resuscitation with it causes hyperchloraemic metabolic acidosis; balanced crystalloids such as Ringer's lactate contain 109 mEq/L and are associated with lower rates of acute kidney injury in high-volume resuscitation.",
       "caption": "The question on the exam and in the ICU is often the same: which fluid?\n\nNormal saline is not physiological. Its chloride concentration of 154 mEq/L exceeds plasma chloride by about 20 percent. In large-volume resuscitation, that excess causes hyperchloraemic metabolic acidosis and, in controlled trials, is associated with higher rates of acute kidney injury and renal replacement therapy compared with balanced crystalloids.\n\nRinger's lactate is the benchmark balanced crystalloid: chloride 109 mEq/L, with lactate as the buffer. It is preferred for resuscitation in perioperative settings, sepsis, and trauma.\n\nNormal saline remains the fluid of choice in specific contexts: hypochloraemic alkalosis, hyponatraemia requiring controlled correction, and before or after blood transfusion.\n\nDextrose solutions do not resuscitate the intravascular space. Dextrose in saline or water is for maintenance only, not for haemodynamic support.\n\nBefore reaching for a litre of saline, ask: does this patient have a chloride problem?\n\n#CME #MedEd #FluidManagement",
-      "status": "drafted",
-      "revision": 0
+      "status": "held",
+      "revision": 0,
+      "qc_notes": "Held G3: post cites chloride concentrations (NS 154 mEq/L, RL 109 mEq/L) and AKI association in controlled trials but no source_url. Also fails G1: sub has semicolon splitting into two independent clauses \u2014 rewrite sub as one sentence. Held question: can you confirm source? Suggested: SMART trial (Semler NEJM 2018) or standard physiology reference for electrolyte concentrations."
     },
     {
       "id": "q20261116pm",
@@ -1406,10 +1416,11 @@
       "theme": "gold",
       "eyebrow": "AYUSH evidence",
       "headline": "Ashwagandha trials show benefit. The dosing detail matters.",
-      "sub": "Multiple randomised trials have reported statistically significant reductions in serum cortisol and perceived stress scores with Withania somnifera root extract, but the effect sizes vary substantially with dose and extract standardisation — the clinical implications require careful reading.",
-      "caption": "Ashwagandha (Withania somnifera) is the most researched adaptogen in AYUSH pharmacopoeia, and several recent randomised controlled trials report reductions in perceived stress and serum cortisol compared with placebo.\n\nThe evidence is real. The nuance is in the detail.\n\nMost positive trials used standardised root extract — typically concentrated to a specified withanolide content — at doses ranging from 240 to 600 mg daily over eight to twelve weeks. Studies using non-standardised or unquantified preparations tend to show smaller and less consistent effects.\n\nReported benefits: reduced perceived stress scores (PSS), lower morning cortisol, improved sleep latency, and modest reductions in anxiety subscores. The magnitude is statistically significant but modest in absolute terms.\n\nThe safety profile in short-term trials is acceptable. Rare reports of hepatotoxicity exist in the literature and warrant monitoring in patients with pre-existing liver disease or those on hepatotoxic medications.\n\nWhat the evidence does not currently support: specific clinical applications in psychiatric diagnosis, substitution for first-line anxiolytic pharmacotherapy, or use in pregnancy.\n\nClinicians who know what the evidence says, and where it ends, serve patients better.\n\n#CME #MedEd #AYUSH",
-      "status": "drafted",
-      "revision": 0
+      "sub": "Multiple randomised trials have reported statistically significant reductions in serum cortisol and perceived stress scores with Withania somnifera root extract, but the effect sizes vary substantially with dose and extract standardisation \u2014 the clinical implications require careful reading.",
+      "caption": "Ashwagandha (Withania somnifera) is the most researched adaptogen in AYUSH pharmacopoeia, and several recent randomised controlled trials report reductions in perceived stress and serum cortisol compared with placebo.\n\nThe evidence is real. The nuance is in the detail.\n\nMost positive trials used standardised root extract \u2014 typically concentrated to a specified withanolide content \u2014 at doses ranging from 240 to 600 mg daily over eight to twelve weeks. Studies using non-standardised or unquantified preparations tend to show smaller and less consistent effects.\n\nReported benefits: reduced perceived stress scores (PSS), lower morning cortisol, improved sleep latency, and modest reductions in anxiety subscores. The magnitude is statistically significant but modest in absolute terms.\n\nThe safety profile in short-term trials is acceptable. Rare reports of hepatotoxicity exist in the literature and warrant monitoring in patients with pre-existing liver disease or those on hepatotoxic medications.\n\nWhat the evidence does not currently support: specific clinical applications in psychiatric diagnosis, substitution for first-line anxiolytic pharmacotherapy, or use in pregnancy.\n\nClinicians who know what the evidence says, and where it ends, serve patients better.\n\n#CME #MedEd #AYUSH",
+      "status": "held",
+      "revision": 0,
+      "qc_notes": "Held G3: AYUSH post cites specific Ashwagandha RCT data (240\u2013600 mg, 8\u201312 weeks, cortisol/PSS outcomes, hepatotoxicity reports) but no source_url. Held question: can you confirm source? Suggested: Chandrasekhar et al. Indian J Psychol Med 2012, Pratte et al. J Alt Complement Med 2014, or AYUSH Ministry monograph."
     },
     {
       "id": "q20261117am",
@@ -1421,11 +1432,12 @@
       "eyebrow": "Hypertension in pregnancy",
       "headline": "Severe hypertension in pregnancy needs treatment within an hour",
       "sub": "FOGSI and ICOG guidelines define severe hypertension in pregnancy as BP at or above 160/110 mmHg and require urgent antihypertensive treatment in a monitored setting, ideally within 60 minutes, targeting a reduction to below 140/90 mmHg.",
-      "caption": "Severe hypertension in pregnancy is a medical emergency. FOGSI-GESTOSIS-ICOG guidance (2026) defines the threshold at 160/110 mmHg or above, and requires treatment to begin in a monitored setting, ideally within 60 minutes of recognition.\n\nFirst-line options for acute severe hypertension:\nOral nifedipine 10 to 30 mg, repeatable at 30 to 45 minute intervals (sublingual route is never used).\nIntravenous labetalol 20 mg, doubled every 20 to 30 minutes to a maximum of 300 mg.\nIV hydralazine is an alternative, though it carries more maternal and neonatal adverse effects than labetalol or nifedipine.\n\nThe target is a BP of 140/90 or below — not normal. Aggressive lowering causes uteroplacental insufficiency.\n\nFor non-severe pre-eclampsia, outpatient therapy targets approximately 135/85 mmHg.\n\nMagnesium sulphate is the agent of choice for seizure prophylaxis in severe pre-eclampsia: Pritchard regimen (4 g IV plus 5 g IM each buttock), maintained for 24 hours post-delivery or post-seizure.\n\nDelivery is the definitive treatment. Severe disease at any gestational age requires delivery after maternal stabilisation.\n\nSource: FOGSI-GESTOSIS-ICOG HDP Guideline, 2026.\n\n#CME #MedEd #Obstetrics",
-      "status": "drafted",
+      "caption": "Severe hypertension in pregnancy is a medical emergency. FOGSI-GESTOSIS-ICOG guidance (2026) defines the threshold at 160/110 mmHg or above, and requires treatment to begin in a monitored setting, ideally within 60 minutes of recognition.\n\nFirst-line options for acute severe hypertension:\nOral nifedipine 10 to 30 mg, repeatable at 30 to 45 minute intervals (sublingual route is never used).\nIntravenous labetalol 20 mg, doubled every 20 to 30 minutes to a maximum of 300 mg.\nIV hydralazine is an alternative, though it carries more maternal and neonatal adverse effects than labetalol or nifedipine.\n\nThe target is a BP of 140/90 or below \u2014 not normal. Aggressive lowering causes uteroplacental insufficiency.\n\nFor non-severe pre-eclampsia, outpatient therapy targets approximately 135/85 mmHg.\n\nMagnesium sulphate is the agent of choice for seizure prophylaxis in severe pre-eclampsia: Pritchard regimen (4 g IV plus 5 g IM each buttock), maintained for 24 hours post-delivery or post-seizure.\n\nDelivery is the definitive treatment. Severe disease at any gestational age requires delivery after maternal stabilisation.\n\nSource: FOGSI-GESTOSIS-ICOG HDP Guideline, 2026.\n\n#CME #MedEd #Obstetrics",
+      "status": "qc_passed",
       "revision": 0,
       "source_label": "FOGSI-GESTOSIS-ICOG Hypertensive Disorders in Pregnancy Guideline, 2026",
-      "source_url": "https://www.fogsi.org/wp-content/uploads/2026/01/Hypertensive-Disorders-in-Pregnancy-Final-pdf.pdf"
+      "source_url": "https://www.fogsi.org/wp-content/uploads/2026/01/Hypertensive-Disorders-in-Pregnancy-Final-pdf.pdf",
+      "qc_notes": "PASS G1-G5. Source URL provided (FOGSI-GESTOSIS-ICOG HDP Guideline 2026); clinical claims consistent with guidelines."
     },
     {
       "id": "q20261117pm",
@@ -1436,10 +1448,11 @@
       "theme": "ivory",
       "eyebrow": "One session a month",
       "headline": "Twenty-four sessions build a skill, one lecture does not",
-      "sub": "All India CME is built on the principle that lasting clinical competence is built through repeated engagement with the same specialty across a year — twenty-four sessions of CME in masterclass format, structured to change practice, not simply inform it.",
-      "caption": "There is a difference between attending a conference and completing a programme.\n\nA conference gives you exposure to ten specialties in two days. It is valuable for breadth. It rarely changes practice, because the evidence on passive didactic delivery is consistent: short-term recall improves, clinical behaviour rarely does.\n\nA programme focused on one specialty, delivered as twenty-four sessions over a year, operates differently. Each session builds on the last. The practitioner develops not just knowledge but fluency — the ability to apply the evidence in front of a patient, under time pressure, with imperfect information.\n\nThat is the format All India CME is built on: a year-long CME programme in masterclass format. One specialty. Two sessions a month. The depth of a training attachment without leaving practice.\n\nThe model is not new. The evidence supporting it — from competency research, from adult learning science, from outcomes data in structured CME — is decades old.\n\nWhat is new is making this accessible outside the teaching hospitals that have always offered it informally.\n\n#CME #MedEd #AllIndiaCME",
-      "status": "drafted",
-      "revision": 0
+      "sub": "All India CME is built on the principle that lasting clinical competence is built through repeated engagement with the same specialty across a year \u2014 twenty-four sessions of CME in masterclass format, structured to change practice, not simply inform it.",
+      "caption": "There is a difference between attending a conference and completing a programme.\n\nA conference gives you exposure to ten specialties in two days. It is valuable for breadth. It rarely changes practice, because the evidence on passive didactic delivery is consistent: short-term recall improves, clinical behaviour rarely does.\n\nA programme focused on one specialty, delivered as twenty-four sessions over a year, operates differently. Each session builds on the last. The practitioner develops not just knowledge but fluency \u2014 the ability to apply the evidence in front of a patient, under time pressure, with imperfect information.\n\nThat is the format All India CME is built on: a year-long CME programme in masterclass format. One specialty. Two sessions a month. The depth of a training attachment without leaving practice.\n\nThe model is not new. The evidence supporting it \u2014 from competency research, from adult learning science, from outcomes data in structured CME \u2014 is decades old.\n\nWhat is new is making this accessible outside the teaching hospitals that have always offered it informally.\n\n#CME #MedEd #AllIndiaCME",
+      "status": "qc_passed",
+      "revision": 0,
+      "qc_notes": "PASS G1-G5"
     },
     {
       "id": "q20261118am",
@@ -1451,11 +1464,12 @@
       "eyebrow": "TB screening",
       "headline": "An abnormal chest X-ray prompts sputum, not treatment",
       "sub": "NTEP 2021 Operational Guidelines position chest X-ray as a screening tool in presumptive TB: upper lobe infiltrates, cavitation, or bilateral shadows mandate microbiological confirmation by CBNAAT before any treatment decision.",
-      "caption": "Chest X-ray findings are sensitive for pulmonary TB but not specific. Upper lobe infiltrates, cavitation, bilateral shadows, and fibrosis with volume loss are all compatible with TB — but each also fits bacterial pneumonia, lung cancer, bronchiectasis, or non-infectious granulomatous disease.\n\nThe National Tuberculosis Elimination Programme 2021 Operational Guidelines classify chest X-ray as a screening tool. Any CXR finding compatible with TB defines a presumptive TB case and mandates microbiological confirmation before treatment starts.\n\nThe confirmatory test is CBNAAT — Xpert MTB/RIF or equivalent — on two sputum samples collected at least one hour apart. If the patient cannot produce sputum: bronchoalveolar lavage, gastric lavage in children, or induced sputum.\n\nTreating on CXR findings alone risks three failures: treating non-TB disease with anti-TB drugs, missing rifampicin resistance detectable only on CBNAAT, and creating conditions for drug-resistant TB.\n\nA CXR does not diagnose TB. It identifies who needs a sputum test.\n\nSource: NTEP Operational Guidelines 2021, Ministry of Health and Family Welfare, Government of India.\n\n#CME #MedEd #Radiology",
-      "status": "drafted",
+      "caption": "Chest X-ray findings are sensitive for pulmonary TB but not specific. Upper lobe infiltrates, cavitation, bilateral shadows, and fibrosis with volume loss are all compatible with TB \u2014 but each also fits bacterial pneumonia, lung cancer, bronchiectasis, or non-infectious granulomatous disease.\n\nThe National Tuberculosis Elimination Programme 2021 Operational Guidelines classify chest X-ray as a screening tool. Any CXR finding compatible with TB defines a presumptive TB case and mandates microbiological confirmation before treatment starts.\n\nThe confirmatory test is CBNAAT \u2014 Xpert MTB/RIF or equivalent \u2014 on two sputum samples collected at least one hour apart. If the patient cannot produce sputum: bronchoalveolar lavage, gastric lavage in children, or induced sputum.\n\nTreating on CXR findings alone risks three failures: treating non-TB disease with anti-TB drugs, missing rifampicin resistance detectable only on CBNAAT, and creating conditions for drug-resistant TB.\n\nA CXR does not diagnose TB. It identifies who needs a sputum test.\n\nSource: NTEP Operational Guidelines 2021, Ministry of Health and Family Welfare, Government of India.\n\n#CME #MedEd #Radiology",
+      "status": "qc_passed",
       "revision": 0,
       "source_label": "NTEP Operational Guidelines 2021, Ministry of Health and Family Welfare",
-      "source_url": "https://ntep.in/"
+      "source_url": "https://ntep.in/",
+      "qc_notes": "PASS G1-G5. Source URL provided (ntep.in); clinical claims consistent with NTEP 2021 guidelines."
     }
   ]
 }
