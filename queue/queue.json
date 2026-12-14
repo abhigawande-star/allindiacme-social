@@ -1922,10 +1922,11 @@
       "headline": "When to suspect sepsis in a newborn",
       "sub": "Early recognition of neonatal sepsis prevents deterioration — here is what the current Indian guidance says.",
       "caption": "A term newborn with poor feeding, temperature instability, and lethargy after 72 hours of life warrants evaluation for late-onset sepsis.\n\nWhich of the following is the most appropriate initial step?\n\nA. Observe for 24 hours before investigating\nB. Send blood culture and start empirical antibiotics\nC. Start antifungals empirically\nD. Perform lumbar puncture before any antibiotics\n\nThe National Neonatology Forum clinical practice guidelines recommend blood culture before initiating empirical parenteral antibiotics in suspected neonatal sepsis. Lumbar puncture is indicated when meningitis is clinically suspected but should not delay antibiotic initiation. Observation alone is not appropriate once sepsis is clinically suspected.\n\nThe standard duration for confirmed neonatal sepsis without meningitis remains 10–14 days of parenteral therapy, though emerging evidence from Indian centres supports a shorter course in selected cases.\n\nSource: NNF Clinical Practice Guidelines — Neonatal Sepsis (2021) | ijpp.in\n\n#CME #MedEd #NeonatalSepsis",
-      "status": "drafted",
+      "status": "qc_failed",
       "revision": 0,
       "source_label": "NNF Clinical Practice Guidelines: Diagnosis and Management of Neonatal Sepsis (2021)",
-      "source_url": "https://ijpp.in/Files/2025/ver2/rational-use-of-antibiotics-in-neonatal-intensive-care-units.pdf"
+      "source_url": "https://ijpp.in/Files/2025/ver2/rational-use-of-antibiotics-in-neonatal-intensive-care-units.pdf",
+      "qc_notes": "G3 FAIL: source_url is IJPP 2025 'Rational use of antibiotics in NICUs'. The opened page contains none of the caption's clinical statements (blood culture before empirical antibiotics, lumbar puncture not delaying antibiotics, 10-14 days of therapy, shorter courses from Indian centres); it only lists the NNF 2021 CPG as a reference. Source label (NNF CPG 2021) does not match the URL. Fix: open the NNF neonatal sepsis CPG itself, re-verify each statement and the duration, drop the 'emerging evidence from Indian centres' line unless sourced, and set source_url to that document. G1, G2, G4, G5 pass."
     },
     {
       "id": "q20261207pm",
@@ -1938,8 +1939,9 @@
       "headline": "Breaking bad news: a practical framework",
       "sub": "The SPIKES protocol remains the most widely taught framework for delivering difficult news to patients and families.",
       "caption": "SPIKES — six steps for a conversation no clinician can avoid.\n\nSetting: ensure privacy, sit down, remove distractions.\nPerception: ask what the patient already understands.\nInvitation: gauge how much detail they want right now.\nKnowledge: share the information in plain language, in small pieces.\nEmotions: acknowledge feelings before continuing.\nStrategy and summary: outline the plan and confirm understanding.\n\nThis structure matters for every specialty. A cardiologist breaking a diagnosis of heart failure, a paediatrician telling a parent about a chromosomal result, an oncologist discussing prognosis — all benefit from deliberate preparation before the conversation begins.\n\nThe two most common errors are rushing to information delivery before assessing what the patient knows, and treating silence as something to fill rather than something to allow.\n\nOne framework. Every specialty. Practised, not improvised.\n\n#CME #MedEd #ClinicalCommunication",
-      "status": "drafted",
-      "revision": 0
+      "status": "qc_passed",
+      "revision": 0,
+      "qc_notes": "PASS G1-G5"
     },
     {
       "id": "q20261208am",
@@ -1952,10 +1954,11 @@
       "headline": "RSSDI 2026: individualised first-line treatment",
       "sub": "India's leading diabetes body has moved away from a one-drug-fits-all approach — here is what that means in practice.",
       "caption": "The RSSDI Clinical Practice Recommendations 2026 mark a significant shift in how type 2 diabetes is initiated in India.\n\nKey change: the first-line pharmacological choice should now be individualised based on the patient's clinical condition and treatment priorities, rather than defaulting automatically to metformin.\n\nScreening update: universal prediabetes screening is now recommended for all adults aged 30 years and above. A one-hour post-glucose test is introduced as an additional early detection tool.\n\nWeight targets: for patients with obesity and diabetes, a sustained weight reduction of 10–15 kg is identified as the strongest predictor of remission.\n\nMedical nutrition therapy and lifestyle modification remain the foundation of prevention and management, before and alongside pharmacotherapy.\n\nThis matters for general medicine, internal medicine, and primary care alike. Individualisation requires knowing the patient's comorbidities, cardiovascular risk, kidney function, and treatment goals before prescribing.\n\nSource: RSSDI Clinical Practice Recommendations 2026 | IJDDC, November 2026\n\n#CME #MedEd #DiabetesIndia",
-      "status": "drafted",
+      "status": "qc_passed",
       "revision": 0,
       "source_label": "RSSDI Clinical Practice Recommendations for the Management of Type 2 Diabetes Mellitus 2026",
-      "source_url": "https://thesouthfirst.com/bold/diabetes-body-recommends-screening-adults-above-30-shifts-away-from-one-size-fits-all-treatment/"
+      "source_url": "https://thesouthfirst.com/bold/diabetes-body-recommends-screening-adults-above-30-shifts-away-from-one-size-fits-all-treatment/",
+      "qc_notes": "PASS G1-G5"
     },
     {
       "id": "q20261208pm",
@@ -1968,8 +1971,9 @@
       "headline": "CME that builds a clinical habit",
       "sub": "A single session teaches a fact. A year-long CME programme builds a practice.",
       "caption": "Most doctors leave a conference with notes they never open.\n\nThat is not a motivation problem. It is a design problem.\n\nRetention requires repetition. Application requires context. Confidence in a clinical skill requires encountering it, in different patients, across a full year of practice.\n\nAll India CME is built on that logic. Each programme takes one specialty, one skill set, and works through it across twenty-four sessions — one every two weeks — so that what you learn in January is reinforced by February, applied in March, and second nature by December.\n\nThis is CME in masterclass format: longitudinal, clinician-led, grounded in Indian guidelines and Indian patients.\n\nNot a lecture to attend. A practice to build.\n\n#CME #MedEd #UniformExcellence",
-      "status": "drafted",
-      "revision": 0
+      "status": "qc_failed",
+      "revision": 0,
+      "qc_notes": "G1 FAIL: sub is two sentences ('A single session teaches a fact. A year-long CME programme builds a practice.'); it must be one sentence. G5 FAIL: repeats the longitudinal-programme and retention message of q20261117pm 'Twenty-four sessions build a skill, one lecture does not', q20261128am and q20261205am, all within the last 30 posts; needs a new angle. G2, G4 pass."
     },
     {
       "id": "q20261209am",
@@ -1982,10 +1986,11 @@
       "headline": "Which patients need a BP target below 130/80?",
       "sub": "Indian hypertension guidance now specifies tighter targets for high-risk groups — here is the current standard.",
       "caption": "The ICMR Standard Treatment Workflow for hypertension (updated May 2026) specifies two target tiers for blood pressure control in Indian adults.\n\nFor all adults: systolic below 140 and diastolic below 90 mmHg.\n\nFor adults with diabetes mellitus, chronic kidney disease, or established cardiovascular disease: systolic below 130 and diastolic below 80 mmHg.\n\nWhich of the following patients requires the tighter target?\n\nA. A 55-year-old with stage 1 hypertension and no other conditions\nB. A 48-year-old with hypertension and type 2 diabetes\nC. A 65-year-old on antihypertensives with no comorbidities\nD. A 40-year-old with elevated BP on first reading\n\nThe correct answer is B. Patients with diabetes, CKD, or established CVD require a stricter systolic target of below 130 mmHg according to current Indian guidance. All adults 18 years and above should have BP measured at every clinic visit.\n\nSource: ICMR STW Hypertension in Adults (May 2026) | icmr.gov.in\n\n#CME #MedEd #Hypertension",
-      "status": "drafted",
+      "status": "qc_failed",
       "revision": 0,
       "source_label": "ICMR Standard Treatment Workflow: Hypertension in Adults (May 2026)",
-      "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1778941063_hypertensioninadults_final.pdf"
+      "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1778941063_hypertensioninadults_final.pdf",
+      "qc_notes": "G3 FAIL: ICMR STW (May/2026) opened. (1) Eyebrow says 'Hypertension targets India 2025'; source is May 2026. (2) Caption says 'two target tiers'; the STW lists three (all adults <140/90; diabetes, CKD or established CVD <130/80; age 80 and above <150/90). (3) The <130/80 target is stated as 'optimal target if tolerated'; the caption and the answer say 'requires' and omit that caveat. The 140/90 and 130/80 numbers and 'BP measured at every clinic visit for adults 18+' do match. Fix the eyebrow year, the tier count and restore the 'if tolerated' caveat. G1, G2, G4, G5 pass."
     },
     {
       "id": "q20261209pm",
@@ -1998,8 +2003,9 @@
       "headline": "Reading an ECG in four systematic steps",
       "sub": "A reproducible ECG interpretation framework reduces errors and builds confidence across all specialties.",
       "caption": "An ECG interpreted without a system is an ECG that gets misread. Use RRIPQ — four steps, every time.\n\nRate: count the R-to-R intervals. Normal is 60–100 beats per minute.\nRhythm: is it regular? Identify P waves — one before every QRS?\nIntervals: PR (normal 120–200 ms), QRS (normal less than 120 ms), QTc (normal less than 440 ms in men, less than 450 ms in women).\nP wave and QRS morphology: axis, bundle branch blocks, hypertrophy, ischaemic changes.\nQuality of the trace: artefact, lead placement errors, standardisation marker.\n\nThe most common missed diagnoses are:\n— WPW pattern (short PR, delta wave)\n— Right bundle branch block confused for STEMI\n— Hyperkalaemia presenting as widened QRS\n\nWhether you are a paediatrician, physician, or anaesthetist, a systematic approach to 12-lead ECG interpretation is a clinical skill worth revisiting each year.\n\n#CME #MedEd #ECGInterpretation",
-      "status": "drafted",
-      "revision": 0
+      "status": "qc_failed",
+      "revision": 0,
+      "qc_notes": "G1 FAIL: headline says 'four systematic steps' and the caption says 'four steps', but five items are listed (Rate, Rhythm, Intervals, P wave and QRS morphology, Quality) under a five-letter mnemonic. G3 FAIL: caption gives numeric thresholds (PR 120-200 ms, QRS <120 ms, QTc <440 ms men and <450 ms women) and a list of 'most common missed diagnoses' with no source_url or named guideline, so nothing could be verified; the QTc cut-offs in particular need checking against a named source. Fix: make the step count consistent, add a named source and verify every number, remove or source the 'most common missed diagnoses'. G2, G4, G5 pass."
     },
     {
       "id": "q20261210am",
@@ -2012,10 +2018,11 @@
       "headline": "Ashwagandha root: what the evidence shows",
       "sub": "The Ministry of Ayush has published a comprehensive safety dossier on ashwagandha, and clinical trial evidence is growing.",
       "caption": "Ashwagandha (Withania somnifera) root has been used in Ayurvedic medicine for centuries as an adaptogen. By March 2025, over 1,900 studies referencing the herb were indexed on PubMed — a doubling in five years, according to data cited by the Ministry of Ayush.\n\nWhat the clinical evidence supports:\n\nStress and anxiety: a 2021 systematic review of seven Indian trials found significant reductions in perceived stress, anxiety, and cortisol levels over 6–8 weeks compared to placebo.\n\nSleep: multiple randomised controlled trials conducted in India show improvements in sleep quality, total sleep time, and sleep latency.\n\nImportant clinical note: the Ministry of Ayush mandates the use of ashwagandha root only — not leaves — in Ayush drug products (advisory, April 2026). Leaves carry a different safety profile.\n\nFor clinicians: ashwagandha root extract is well tolerated in short-term use. Patients may be using it. Knowing the evidence helps you counsel them accurately.\n\nSource: Ministry of Ayush safety dossier (2024); Ministry of Ayush advisory (April 2026)\n\n#CME #MedEd #Ayurveda",
-      "status": "drafted",
+      "status": "qc_failed",
       "revision": 0,
       "source_label": "Ministry of Ayush Ashwagandha Safety Dossier (2024) and Advisory (April 2026)",
-      "source_url": "https://ccras.nic.in/wp-content/uploads/2024/09/Ministry-of-Ayush-press-statement-ashwagandha.pdf"
+      "source_url": "https://ccras.nic.in/wp-content/uploads/2024/09/Ministry-of-Ayush-press-statement-ashwagandha.pdf",
+      "qc_notes": "G3 FAIL: source_url is the Ministry of Ayush 2024 press statement on ashwagandha safety. It supports only that the expert committee found the root safe and well tolerated. It does not contain the '1,900 PubMed studies by March 2025' figure, the 2021 systematic review of seven Indian trials (stress, anxiety, cortisol, 6-8 weeks), the sleep RCT claims, or the April 2026 root-only advisory (the document predates it). Fix: source each claim to the actual dossier, review or advisory, open it, and cut anything unsupported. G5 FAIL: ashwagandha already covered in q20261204pm (and q20261116pm); topic repeats within the last 30 posts. G1, G2, G4 pass."
     },
     {
       "id": "q20261210pm",
@@ -2028,10 +2035,11 @@
       "headline": "FOGSI 2024: what every ANC visit must include",
       "sub": "FOGSI and ICOG's updated good clinical practice recommendations define the minimum essential care for every healthy pregnant woman.",
       "caption": "The FOGSI-ICOG Good Clinical Practice Recommendations for Routine Antenatal Care (2024) specify a structured care package for all healthy pregnant women.\n\nEssential at every visit: blood pressure measurement, weight, uterine fundal height, foetal heart rate auscultation, and urine dipstick for protein and glucose.\n\nInvestigations mandated in the first trimester: haemoglobin, blood group and Rh typing, urine culture, blood glucose, VDRL, HIV, hepatitis B surface antigen, and thyroid function.\n\nUltrasound: dating scan at 11–14 weeks (combined first trimester screening), anomaly scan at 18–20 weeks, and growth scan at 28–32 weeks are recommended for the basic essential care package.\n\nGestational diabetes screening: universal testing is recommended between 24 and 28 weeks using DIPSI criteria (non-fasting 75 g glucose, 2-hour value above 140 mg/dL diagnostic of GDM) in the Indian context.\n\nA structured ANC approach reduces missed diagnoses and prevents avoidable maternal and perinatal complications.\n\nSource: FOGSI-ICOG GCPR — Routine Antenatal Care for the Healthy Pregnant Woman (2024) | fogsi.org\n\n#CME #MedEd #AntenatalCare",
-      "status": "drafted",
+      "status": "qc_failed",
       "revision": 0,
       "source_label": "FOGSI-ICOG Good Clinical Practice Recommendations: Routine Antenatal Care (2024)",
-      "source_url": "https://fogsi.org/wp-content/uploads/2024/08/Binder_Routine-Antenatal-Care-for-the-Healthy-Pregnant-Women.pdf"
+      "source_url": "https://fogsi.org/wp-content/uploads/2024/08/Binder_Routine-Antenatal-Care-for-the-Healthy-Pregnant-Women.pdf",
+      "qc_notes": "G3 FAIL: FOGSI-ICOG GCPR 2024 opened; caption mismatches: (1) fetal heart auscultation is listed from 24-26 weeks, not at every visit, and the every-visit dipstick is for protein only (glucose not stated). (2) HIV, syphilis and hepatitis B are 'counselled and offered', not 'mandated'; TSH and DIPSI are offered at the first visit. (3) The basic essential package asks for one dating scan before 12 weeks and one anomaly scan before 24 weeks; 11-14 week combined screening and third-trimester growth scans sit under additional care, and a '28-32 weeks' growth scan does not appear (30-36 weeks: 'USG if feasible'). (4) GDM: guideline screens at first contact and again at 24-28 weeks if negative, and the cut-off is >=140 mg/dL, not 'above 140'. Fix against the document. G1, G2, G4, G5 pass."
     },
     {
       "id": "q20261211am",
@@ -2044,8 +2052,9 @@
       "headline": "AEIOU-TIPS: causes of acute altered sensorium",
       "sub": "A reliable mnemonic for a common and high-stakes presentation you will encounter in every specialty.",
       "caption": "A patient arrives confused, agitated, or unresponsive. What is the differential?\n\nAEIOU-TIPS — systematically covers every life-threatening cause.\n\nA — Alcohol and drugs\nE — Epilepsy and post-ictal state\nI — Insulin (hypoglycaemia or hyperglycaemia)\nO — Overdose / Opioids\nU — Uraemia and metabolic causes\n\nT — Trauma and temperature extremes\nI — Infection (meningitis, encephalitis, septic encephalopathy)\nP — Psychiatric and psychogenic\nS — Stroke and structural causes\n\nThe most missed causes in Indian emergency settings: hypoglycaemia (check BGL before anything else), hyponatraemia, and septic encephalopathy — especially in elderly patients presenting without fever.\n\nRule: check BGL, BPM, SpO2, and temperature in the first 60 seconds of a confused patient presentation. These four vitals will not give you the diagnosis, but they will tell you how fast to move.\n\n#CME #MedEd #NeurologicalEmergency",
-      "status": "drafted",
-      "revision": 0
+      "status": "qc_failed",
+      "revision": 0,
+      "qc_notes": "G3 FAIL: caption gives management advice (check BGL, BPM, SpO2 and temperature in the first 60 seconds) and an epidemiological claim ('most missed causes in Indian emergency settings: hypoglycaemia, hyponatraemia, septic encephalopathy') with no source_url or named guideline, so neither can be verified. 'BPM' is ambiguous (pulse rate vs blood pressure). Fix: add a named source for the first-minute checks, remove or source the Indian-settings claim, clarify BP versus pulse. G1, G2, G4, G5 pass."
     },
     {
       "id": "q20261211pm",
@@ -2058,10 +2067,11 @@
       "headline": "Which tests are truly needed before elective surgery?",
       "sub": "The Indian Society of Anaesthesiologists guidelines provide evidence-based direction on routine preoperative investigations for ASA 1–2 patients.",
       "caption": "Routine ordering of a full panel before every elective case adds cost, delays, and false positives without improving outcomes. The ISA Clinical Practice Guidelines (Indian Journal of Anaesthesia, May 2022) provide recommendations for ASA physical status 1 and 2 patients scheduled for elective procedures.\n\nKey principles from the ISA guidelines:\n\nInvestigations should be ordered based on the patient's comorbidities and the planned procedure — not reflexively for all elective cases.\n\nFor healthy ASA 1 patients under 40 years, most routine blood and ECG investigations are not indicated unless the surgical procedure carries specific risk.\n\nHaemoglobin and blood group are warranted when significant blood loss is anticipated. Renal function tests are indicated in patients with hypertension, diabetes, or nephrotoxic drug exposure.\n\nECG is recommended in patients above 40 years, or in those with known cardiac history regardless of age.\n\nThe same guidelines note that validity of previous investigation results should be assessed before repeating tests, to avoid unnecessary duplication.\n\nSource: ISA Clinical Practice Guidelines — Preoperative Investigations, Indian Journal of Anaesthesia (May 2022)\n\n#CME #MedEd #Perioperative",
-      "status": "drafted",
+      "status": "qc_failed",
       "revision": 0,
       "source_label": "ISA Clinical Practice Guidelines — Preoperative Investigations, Indian Journal of Anaesthesia, May 2022",
-      "source_url": "https://medicaldialogues.in/anesthesia/guidelines/preoperative-investigations-major-takeaways-from-isa-guidelines-97661"
+      "source_url": "https://medicaldialogues.in/anesthesia/guidelines/preoperative-investigations-major-takeaways-from-isa-guidelines-97661",
+      "qc_notes": "G3 FAIL: source_url is a Medical Dialogues summary of the ISA guideline (IJA, May 2022); the caption does not match it: CBC is suggested for all surgery (not 'most routine blood tests not indicated'); ECG is suggested at age 45 and above for non-cardiac minor and intermediate surgery and for all major surgery (caption says above 40 and 'known cardiac history'); serum creatinine is suggested for intermediate and major surgery (caption ties it to hypertension, diabetes or nephrotoxic drugs); blood group testing is not mentioned; validity of previous results is 2 months (CBC, renal, liver, coagulation) and 12 months (ECG, chest X-ray), not stated. Fix against the ISA paper itself. G1, G2, G4, G5 pass."
     },
     {
       "id": "q20261212am",
@@ -2074,8 +2084,9 @@
       "headline": "CME built for how doctors actually practise",
       "sub": "All India CME is designed around one principle: clinical learning should fit into the rhythm of clinical work.",
       "caption": "Most CME is built for the conference hall.\n\nBusy schedules. Limited leave. Time zones. Night shifts. A two-day programme attended twice a year does not change how you manage a patient on a Tuesday morning.\n\nAll India CME is different by design.\n\nSessions are online and asynchronous where possible — so a paediatrician in Nagpur, a gynaecologist in Kolkata, and a physician in Coimbatore can all access the same programme without leaving their practice.\n\nEach specialty programme runs for twelve months. That is not an accident. Behaviour change in clinical practice requires repeated exposure over time, not a single intensive burst.\n\nThe content is grounded in Indian guidelines — IAP, FOGSI, RSSDI, ISA, ICMR — not adapted from Western protocols that do not reflect Indian patients, Indian resources, or Indian disease patterns.\n\nCME in masterclass format. Uniform excellence in clinical practice.\n\n#CME #MedEd #IndianClinicians",
-      "status": "drafted",
-      "revision": 0
+      "status": "qc_failed",
+      "revision": 0,
+      "qc_notes": "G2/G4 FAIL: (1) 'Western protocols that do not reflect Indian patients' is dismissive of international guidance and conflicts with standards A9, which allows WHO or leading international guidelines where no Indian one exists. (2) 'Sessions are online and asynchronous where possible' is a delivery-format claim not in the founder-set rules (A2 confirms only a year-long programme of twenty-four sessions). (3) Eyebrow 'Why clinicians choose us' asserts adoption with nothing behind it (A5). Fix: remove all three and keep the programme-design message. G1, G5 pass."
     },
     {
       "id": "q20261212pm",
@@ -2088,10 +2099,11 @@
       "headline": "When does a headache need neuroimaging?",
       "sub": "Not all headaches require a CT or MRI — here is a rational framework for deciding when imaging adds clinical value.",
       "caption": "Headache is one of the most common presentations in Indian outpatient settings. It is also one of the most imaged — often unnecessarily.\n\nRed flag features that indicate imaging is appropriate:\n\n— Thunderclap onset (worst headache of life — subarachnoid haemorrhage until proven otherwise)\n— New headache in a patient above 50 years\n— Headache with fever, neck stiffness, or altered consciousness\n— Headache with focal neurological signs, papilloedema, or new-onset seizures\n— Headache following head trauma\n— Headache in a known or suspected immunocompromised patient\n— Progressive headache worsening over days to weeks\n\nImaging is generally not indicated for:\n\n— Episodic migraine with established diagnosis and no change in pattern\n— Tension-type headache without red flags\n— Headache that fully resolves with standard analgesia and returns to baseline\n\nOrdering a CT for every headache increases radiation exposure, cost, and incidental findings without improving outcomes.\n\nRed flags drive imaging. Routine headaches do not.\n\nSource: IRIA and ACR Appropriateness Criteria for Headache (applied in Indian context)\n\n#CME #MedEd #NeuroimagingIndia",
-      "status": "drafted",
+      "status": "held",
       "revision": 0,
       "source_label": "ACR Appropriateness Criteria for Headache; IRIA academic standards",
-      "source_url": "https://www.thieme-connect.com/products/ejournals/pdf/10.1055/s-0044-1779735.pdf"
+      "source_url": "https://www.thieme-connect.com/products/ejournals/pdf/10.1055/s-0044-1779735.pdf",
+      "qc_notes": "G3 HELD: source_url (Thieme-Connect PDF, DOI 10.1055/s-0044-1779735) is blocked by an anti-bot page and could not be opened; a DOI search did not identify the article. The source label names 'ACR Appropriateness Criteria' and 'IRIA academic standards', which is not a single document. QUESTION FOR FOUNDER: please open the PDF and confirm it supports the red-flag list (thunderclap, new headache above 50, fever or neck stiffness, focal signs, post-trauma, immunocompromise, progressive) and the 'no imaging' list, or name the exact guideline to cite. G1, G2, G4, G5 pass."
     },
     {
       "id": "q20261213am",
@@ -2104,10 +2116,11 @@
       "headline": "Triphala: evidence behind a classic formula",
       "sub": "Triphala is one of the most widely used Ayurvedic formulations in India, with a growing body of clinical evidence.",
       "caption": "Triphala — a combination of three fruits used in classical Ayurveda — is among the most prescribed formulations in Indian traditional medicine.\n\nIts three components are amalaki (Emblica officinalis), bibhitaki (Terminalia bellirica), and haritaki (Terminalia chebula).\n\nWhat the evidence supports:\n\nGastrointestinal function: clinical studies have demonstrated laxative and prebiotic effects, with improvements in bowel regularity and constipation reported in human trials.\n\nAntioxidant activity: Triphala is a rich source of polyphenols. In vitro and animal studies show significant free radical scavenging activity.\n\nLipid modulation: preliminary clinical data suggest a modest effect on lipid profiles, though evidence is not yet strong enough for clinical recommendation as a lipid-lowering agent.\n\nOral health: clinical trials support its use as a mouthwash in reducing plaque and gingival inflammation when compared to standard chlorhexidine preparations.\n\nWhat to tell patients: Triphala is generally well tolerated in recommended doses. It is not a substitute for allopathic management of significant gastrointestinal, metabolic, or lipid disorders, but may be used as a complementary intervention.\n\nSource: Ayurvedic Pharmacopoeia of India; published clinical trial literature\n\n#CME #MedEd #TraditionalMedicine",
-      "status": "drafted",
+      "status": "held",
       "revision": 0,
       "source_label": "Ayurvedic Pharmacopoeia of India; published clinical trial evidence on Triphala",
-      "source_url": "https://ayush.gov.in"
+      "source_url": "https://ayush.gov.in",
+      "qc_notes": "G3 HELD: source_url is the ayush.gov.in homepage, which returned no content, so none of the Triphala claims (laxative and prebiotic effect, modest lipid effect, mouthwash versus chlorhexidine, tolerability) could be verified; 'Ayurvedic Pharmacopoeia of India; published clinical trial literature' names no specific document. QUESTION FOR FOUNDER: which Pharmacopoeia monograph or trials should this cite? Please supply or open it. Note: 'allopathic management' may read as less than respectful; 'modern medicine' is safer. G1, G2, G5 pass."
     },
     {
       "id": "q20261213pm",
@@ -2120,8 +2133,9 @@
       "headline": "Normal saline or Ringer's lactate: which to choose?",
       "sub": "The choice of IV fluid matters — here is a practical decision framework every clinician should have.",
       "caption": "IV fluids are prescribed more often than almost any other intervention in hospital medicine. The choice between normal saline and Ringer's lactate is frequently made by habit rather than evidence.\n\nNormal saline (0.9% NaCl): contains 154 mmol/L each of sodium and chloride. High chloride load causes hyperchloraemic metabolic acidosis in large volumes. Preferred for hypochloraemic alkalosis (e.g., pyloric stenosis, prolonged vomiting) and in patients with head injury where hypotonic solutions are contraindicated.\n\nRinger's lactate (Hartmann's solution): more physiologically balanced. Lower chloride content. Preferred for surgical fluid replacement, resuscitation, burns, and most general intraoperative use. Lactate is converted to bicarbonate in the liver — avoid in severe liver failure.\n\nWhen to avoid Ringer's lactate: hyperkalaemia (RL contains 4 mmol/L K+) and when given with blood products (calcium in RL can chelate citrate anticoagulant in packed cells — flush with normal saline when transfusing).\n\nPractical rule: Ringer's lactate for resuscitation and surgical fluids. Normal saline when you have a reason to choose it.\n\n#CME #MedEd #FluidTherapy",
-      "status": "drafted",
-      "revision": 0
+      "status": "qc_failed",
+      "revision": 0,
+      "qc_notes": "G3 FAIL: caption gives composition figures (NS 154 mmol/L sodium and chloride; RL potassium 4 mmol/L), contraindications (RL in hyperkalaemia, with blood products, in severe liver failure) and usage rules with no source_url or named guideline. The 'avoid RL in hyperkalaemia' advice in particular needs a named current source (it is contested in recent literature; verify). 'Frequently made by habit rather than evidence' is also unsourced. Fix: add a named guideline and verify each figure and caveat. G1, G2, G4 pass. Note: topic is close to held q20261116am (IV fluid chloride), outside the 30-post window."
     }
   ]
 }
